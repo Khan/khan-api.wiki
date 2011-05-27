@@ -12,7 +12,7 @@ All of the methods below return [JSONP](http://en.wikipedia.org/wiki/JSONP) if y
 
 The Khan Academy API uses an [OAuth](http://oauth.net/) flow for authentication and authorization. We support multiple identity providers (Facebook and Google), so the individual flow for each user logging into the Khan Academy through your application may be slightly different. However, we handle all of that behind the scenes for you, and as a developer you only need to worry about implementing the following OAuth flow. 
 
-There are tons of [OAuth clients](http://oauth.net/code/) out there that will help you set up each request's required OAuth parameters described below.
+Have no fear! There are tons of [OAuth client libraries](http://oauth.net/code/) out there that will help you set up each request's required OAuth parameters described below without much work.
 
 You'll need to [[get a consumer token and secret]] for your app before you can start authenticating users. Once you have your consumer token and secret...
 
@@ -78,6 +78,9 @@ Now that you have your access token, you can make requests to any of the methods
 **Results Example**  
 Results vary depending on method being called. If you pass an invalid access token, you'll receive a `401 Unauthorized` response.
 
+### Invalid and expired tokens
+
+Tokens may be invalidated or expired by Google or Facebook for various reasons. In the event that you receive a 401 when providing your access token, it is up to your app to ask the user to authenticate again.
 
 ## Methods
 
