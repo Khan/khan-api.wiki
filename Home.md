@@ -8,6 +8,43 @@ The current API version is 1.0. Documentation for [API v0.1](https://sites.googl
 
 All of the methods below return [JSONP](http://en.wikipedia.org/wiki/JSONP) if you add the `&callback=yourFunction` parameter to your request.
 
+## Authentication
+
+The Khan Academy API uses an [OAuth](http://oauth.net/) flow for authentication and authorization. Since we support multiple identity providers (Facebook and Google), the individual flow for each user logging into the Khan Academy through your application may be slightly different. However, we handle all of that behind the scenes for you, and as a developer you only need to worry about implementing the following OAuth flow.
+
+You'll need to [[get a consumer token and secret]] for your app before you can start authenticating users. Once you have your consumer token and secret...
+
+### 1. Getting a request token
+
+The first thing you'll need to do is grab a request token. You do this by opening the user's browser window at or redirecting to our request token url with appropiate OAuth parameters.
+
+`/api/auth/request_token`    
+
+**Results**  
+Navigates user through request token retrieval and authorization for the identity provider of their choice. Redirects to callback url specified by `oauth_callback` (or `/api/auth/default_callback` if a custom callback url is not provided) with additional OAuth parameters identifying the request token in the query string.
+
+**Parameters**  
+`oauth_consumer_key` (required) - Your app's consumer key  
+`oauth_nonce` (required) - Random 64-bit, unsigned number encoded as an ASCII string in decimal format. The nonce/timestamp pair should always be unique.  
+`oauth_version` (required) - OAuth version used by your app. Must be "1.0" for now.  
+`oauth_signature` (required) - String generated using the referenced signature method.  
+`oauth_signature_method` (required) - Signature algorithm (currently only support "HMAC-SHA1")  
+`oauth_timestamp` (required) - Integer representing the time the request is sent. The timestamp should be expressed in number of seconds after January 1, 1970 00:00:00 GMT.  
+`oauth_callback` (optional) - URL to redirect to after request token is received and authorized by the user's chosen identity provider.  
+
+**Results Example**
+Once the request token is received and authorized, your user's browser will be redirected to oauth_callback url with `oauth_token`, `oauth_secret`, and, if a non-default callback url was provided, `oauth_verifier` parameters. Your app should detect this redirect and grab these parameters from the query string for use in the next step.  
+
+For example, your user will be redirected to: `http://www.khanacademy.org/api/auth/default_callback?oauth_token={token}&oauth_secret={secret}`
+
+### 2. Getting an access token
+
+...do stuff
+
+### 3. Making authenticated API calls
+
+...do stuff
+
 ## Methods
 
 ### Videos and Playlists
