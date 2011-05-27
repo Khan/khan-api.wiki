@@ -487,3 +487,62 @@ Retrieve UserExercise object representing a specific exercise, identified by `<e
     "user": "http://facebookid.khanacademy.org/1305017"
 }
 </pre>
+
+
+<br/><br/><br/>
+
+`/api/v1/users/playlists`  
+
+**Results**  
+Retrieve list of UserPlaylist objects representing all playlists watched by a specific user. Includes information about the total number of seconds watched in each playlist, the last time each playlist was watched, and more. [[Requires authentication]]. The logged-in user can only retrieve information about herself and her students.
+
+**Parameters**  
+`email` (required) - the email address (coach or student id) of user
+
+**Results Example**
+<pre>[
+    {
+        "kind": "UserPlaylist", 
+        "last_watched": "Wed Apr 27 20:39:47 2011", 
+        "playlist": {
+            "api_url": "http://www.khanacademy.org/api/playlistvideos?playlist=Algebra", 
+            "description": "Topics covered from very basic algebra all the way through algebra II.  This is the best algebra playlist to start at if you've never seen algebra before.  Once you get your feet wet, you may want to try some of the videos in the \"Algebra I Worked Examples\" playlist.", 
+            "kind": "Playlist", 
+            "title": "Algebra", 
+            "url": "http://gdata.youtube.com/feeds/api/playlists/7AF1C14AF1B05894", 
+            "youtube_id": "7AF1C14AF1B05894"
+        }, 
+        "seconds_watched": 49, 
+        "title": "Algebra", 
+        "user": "you@gmail.com"
+    },
+    ...
+]</pre>
+
+<br/><br/><br/>
+
+`/api/v1/users/playlists/<playlist_title>`  
+
+**Results**  
+Retrieve UserPlaylist object representing a specific playlist, identified by `<playlist_title>`, watched by a specific user. Includes information about the total number of seconds watched in each playlist, the last time each playlist was watched, and more. [[Requires authentication]]. The logged-in user can only retrieve information about herself and her students.
+
+**Parameters**  
+`email` (required) - the email address (coach or student id) of user
+
+**Results Example**
+<pre>{
+    "kind": "UserPlaylist", 
+    "last_watched": "Wed Apr 27 20:39:47 2011", 
+    "playlist": {
+        "api_url": "http://www.khanacademy.org/api/playlistvideos?playlist=Algebra", 
+        "description": "Topics covered from very basic algebra all the way through algebra II.  This is the best algebra playlist to start at if you've never seen algebra before.  Once you get your feet wet, you may want to try some of the videos in the \"Algebra I Worked Examples\" playlist.", 
+        "kind": "Playlist", 
+        "title": "Algebra", 
+        "url": "http://gdata.youtube.com/feeds/api/playlists/7AF1C14AF1B05894", 
+        "youtube_id": "7AF1C14AF1B05894"
+    }, 
+    "seconds_watched": 49, 
+    "title": "Algebra", 
+    "user": "you@gmail.com"
+}
+</pre>
