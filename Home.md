@@ -392,3 +392,42 @@ Retrieve list of UserVideo objects representing all videos watched by a specific
     },
     ...
 ]</pre>
+
+<br/><br/><br/>
+
+`/api/v1/users/videos/<youtube_id>`  
+
+**Results**  
+Retrieve UserVideo object representing a specific video, identified by `<youtube_id>`, watched by a specific user. Includes information about the amount of video watched, points received, and more. [[Requires authentication]]. The logged-in user can only retrieve information about herself and her students.
+
+**Parameters**  
+`email` (required) - the email address (coach or student id) of user
+
+**Results Example**
+<pre>{
+    "completed": false, 
+    "duration": 478, 
+    "kind": "UserVideo", 
+    "last_second_watched": 90, 
+    "last_watched": "Thu Dec 23 15:08:14 2010", 
+    "points": 16, 
+    "seconds_watched": 10, 
+    "user": "you@gmail.com", 
+    "video": {
+        "date_added": "Sun Feb 20 16:27:08 2011", 
+        "description": "(Ax+By)(Ax+By)", 
+        "duration": 478, 
+        "ka_url": "http://www.khanacademy.org/video/level-1-multiplying-expressions", 
+        "keywords": "Algebra", 
+        "kind": "Video", 
+        "playlists": [
+            "Algebra"
+        ], 
+        "readable_id": "level-1-multiplying-expressions", 
+        "title": "Level 1 multiplying expressions", 
+        "url": "http://www.youtube.com/watch?v=Sc0e6xrRJYY&feature=youtube_gdata_player", 
+        "views": 43821, 
+        "youtube_id": "Sc0e6xrRJYY"
+    }
+}
+</pre>
