@@ -1,4 +1,8 @@
-## Videos and Playlists
+<a href="#videos">Videos and Playlists</a>  
+<a href="#exercises">Exercises</a>  
+<a href="#users">Users and User Data</a>  
+
+## <a name="videos">Videos and Playlists</a>
 
 ###/api/v1/playlists  
 
@@ -174,7 +178,7 @@ This method honors `ETag` and `If-None-Match` headers. If your client makes use 
 
 <br/>
 
-## Exercises
+## <a name="exercises">Exercises</a>
 
 ###/api/v1/exercises  
 
@@ -292,6 +296,8 @@ Retrieve a list of all exercises associated with video identified by `<youtube_i
 ]</pre>
 
 <br/>
+
+## <a name="users">Users and user data</a>
 
 ###/api/v1/users  
 
