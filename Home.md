@@ -300,3 +300,95 @@ Retrieve a list of all exercises associated with video identified by `<youtube_i
     },
     ...
 ]</pre>
+
+<br/><br/><br/>
+
+`/api/v1/users`  
+
+**Results**  
+Retrieve user data about for the user identified by the `email` parameter. [[Requires authentication]]. The logged-in user can only retrieve information about herself and her students.
+
+**Parameters**  
+`email` (required) - the email address (coach or student id) of user
+
+**Results Example**
+<pre>{
+    "all_proficient_exercises": [
+        "addition_1", 
+        "subtraction_1", 
+        "multiplication_0.5"
+    ], 
+    "coaches": [
+        "yourcoach@gmail.com"
+    ], 
+    "joined": "Sun Nov  7 22:53:46 2010", 
+    "kind": "UserData", 
+    "last_activity": "Wed May  4 06:41:10 2011", 
+    "last_login": "Sun Nov  7 22:53:46 2010", 
+    "map_coords": "-0.149799096981:0.727492487312:8", 
+    "points": 9188, 
+    "proficient_exercises": [
+        "addition_1", 
+        "subtraction_1", 
+        "multiplication_0.5"
+    ], 
+    "suggested_exercises": [
+        "addition_2", 
+        "subtraction_2"
+    ], 
+    "total_seconds_watched": 105, 
+    "user": "you@gmail.com"
+}
+</pre>
+
+<br/><br/><br/>
+
+`/api/v1/users/me`  
+
+**Results**  
+Retrieve user data about the currently logged in user. [[Requires authentication]].
+
+**Results Example**
+<pre>(same as /api/v1/users above)</pre>
+
+
+<br/><br/><br/>
+
+`/api/v1/users/videos`  
+
+**Results**  
+Retrieve list of UserVideo objects representing all videos watched by a specific user. Includes information about the amount of each video watched, points received, and more. [[Requires authentication]]. The logged-in user can only retrieve information about herself and her students.
+
+**Parameters**  
+`email` (required) - the email address (coach or student id) of user
+
+**Results Example**
+<pre>[
+   {
+        "completed": false, 
+        "duration": 172, 
+        "kind": "UserVideo", 
+        "last_second_watched": 20, 
+        "last_watched": "Mon Feb 28 00:39:32 2011", 
+        "points": 44, 
+        "seconds_watched": 10, 
+        "user": "you@gmail.com",
+        "video": {
+            "date_added": "Sun Feb 20 16:39:42 2011", 
+            "description": "U03_L2_T2_we1 Multiplying Decimals", 
+            "duration": 172, 
+            "ka_url": "http://www.khanacademy.org/video/multiplying-decimals", 
+            "keywords": "U03_L2_T2_we1, Multiplying, Decimals", 
+            "kind": "Video", 
+            "playlists": [
+                "Developmental Math"
+            ], 
+            "readable_id": "multiplying-decimals", 
+            "title": "Multiplying Decimals", 
+            "url": "http://www.youtube.com/watch?v=JEHejQphIYc&feature=youtube_gdata_player", 
+            "views": 9837, 
+            "youtube_id": "JEHejQphIYc"
+        }
+    },
+    ...
+]</pre>
