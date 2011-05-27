@@ -309,7 +309,7 @@ Retrieve a list of all exercises associated with video identified by `<youtube_i
 Retrieve user data about for the user identified by the `email` parameter. [[Requires authentication]]. The logged-in user can only retrieve information about herself and her students.
 
 **Parameters**  
-`email` (required) - the email address (coach or student id) of user
+`email` (required) - the email address (coach or student id) of user, or "me" for currently logged in user
 
 **Results Example**
 <pre>{
@@ -360,7 +360,7 @@ Retrieve user data about the currently logged in user. [[Requires authentication
 Retrieve list of UserVideo objects representing all videos watched by a specific user. Includes information about the amount of each video watched, points received, and more. [[Requires authentication]]. The logged-in user can only retrieve information about herself and her students.
 
 **Parameters**  
-`email` (required) - the email address (coach or student id) of user
+`email` (required) - the email address (coach or student id) of user, or "me" for currently logged in user
 
 **Results Example**
 <pre>[
@@ -401,7 +401,7 @@ Retrieve list of UserVideo objects representing all videos watched by a specific
 Retrieve UserVideo object representing a specific video, identified by `<youtube_id>`, watched by a specific user. Includes information about the amount of video watched, points received, and more. [[Requires authentication]]. The logged-in user can only retrieve information about herself and her students.
 
 **Parameters**  
-`email` (required) - the email address (coach or student id) of user
+`email` (required) - the email address (coach or student id) of user, or "me" for currently logged in user
 
 **Results Example**
 <pre>{
@@ -440,7 +440,7 @@ Retrieve UserVideo object representing a specific video, identified by `<youtube
 Retrieve list of UserExercise objects representing all exercises engaged by a specific user. Includes information about the number of problems attempted, current streak, longest streak, and more. [[Requires authentication]]. The logged-in user can only retrieve information about herself and her students.
 
 **Parameters**  
-`email` (required) - the email address (coach or student id) of user
+`email` (required) - the email address (coach or student id) of user, or "me" for currently logged in user
 
 **Results Example**
 <pre>[
@@ -469,7 +469,7 @@ Retrieve list of UserExercise objects representing all exercises engaged by a sp
 Retrieve UserExercise object representing a specific exercise, identified by `<exercise_name>`, engaged by a specific user. Includes information about the number of problems attempted, current streak, longest streak, and more. [[Requires authentication]]. The logged-in user can only retrieve information about herself and her students.
 
 **Parameters**  
-`email` (required) - the email address (coach or student id) of user
+`email` (required) - the email address (coach or student id) of user, or "me" for currently logged in user
 
 **Results Example**
 <pre>{
@@ -497,7 +497,7 @@ Retrieve UserExercise object representing a specific exercise, identified by `<e
 Retrieve list of UserPlaylist objects representing all playlists watched by a specific user. Includes information about the total number of seconds watched in each playlist, the last time each playlist was watched, and more. [[Requires authentication]]. The logged-in user can only retrieve information about herself and her students.
 
 **Parameters**  
-`email` (required) - the email address (coach or student id) of user
+`email` (required) - the email address (coach or student id) of user, or "me" for currently logged in user
 
 **Results Example**
 <pre>[
@@ -527,7 +527,7 @@ Retrieve list of UserPlaylist objects representing all playlists watched by a sp
 Retrieve UserPlaylist object representing a specific playlist, identified by `<playlist_title>`, watched by a specific user. Includes information about the total number of seconds watched in each playlist, the last time each playlist was watched, and more. [[Requires authentication]]. The logged-in user can only retrieve information about herself and her students.
 
 **Parameters**  
-`email` (required) - the email address (coach or student id) of user
+`email` (required) - the email address (coach or student id) of user, or "me" for currently logged in user
 
 **Results Example**
 <pre>{
