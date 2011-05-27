@@ -10,7 +10,9 @@ All of the methods below return [JSONP](http://en.wikipedia.org/wiki/JSONP) if y
 
 ## Authentication
 
-The Khan Academy API uses an [OAuth](http://oauth.net/) flow for authentication and authorization. We support multiple identity providers (Facebook and Google), so the individual flow for each user logging into the Khan Academy through your application may be slightly different. However, we handle all of that behind the scenes for you, and as a developer you only need to worry about implementing the following OAuth flow.
+The Khan Academy API uses an [OAuth](http://oauth.net/) flow for authentication and authorization. We support multiple identity providers (Facebook and Google), so the individual flow for each user logging into the Khan Academy through your application may be slightly different. However, we handle all of that behind the scenes for you, and as a developer you only need to worry about implementing the following OAuth flow. 
+
+There are tons of [OAuth clients](http://oauth.net/code/) out there that will help you set up each request's required OAuth parameters described below.
 
 You'll need to [[get a consumer token and secret]] for your app before you can start authenticating users. Once you have your consumer token and secret...
 
@@ -48,7 +50,7 @@ Takes request token and exchanges it for an access token which can be used to ma
 
 **Parameters**  
 `oauth_consumer_key` (required) - Your app's consumer key  
-`oauth_token` (required) - Previously authorized request token
+`oauth_token` (required) - Previously authorized request token  
 `oauth_nonce` (required) - Random 64-bit, unsigned number encoded as an ASCII string in decimal format. The nonce/timestamp pair should always be unique.  
 `oauth_version` (required) - OAuth version used by your app. Must be "1.0" for now.  
 `oauth_signature` (required) - String generated using the referenced signature method.  
@@ -62,7 +64,20 @@ Takes request token and exchanges it for an access token which can be used to ma
 
 ### 3. Making authenticated API calls
 
-...do stuff
+Now that you have your access token, you can make requests to any of the methods that require authentication. You do so by using your OAuth client to make the request, including the following required OAuth parameters and an appropriate signature.
+
+**Parameters**  
+`oauth_consumer_key` (required) - Your app's consumer key  
+`oauth_token` (required) - Your shiny new access token  
+`oauth_nonce` (required) - Random 64-bit, unsigned number encoded as an ASCII string in decimal format. The nonce/timestamp pair should always be unique.  
+`oauth_version` (required) - OAuth version used by your app. Must be "1.0" for now.  
+`oauth_signature` (required) - String generated using the referenced signature method.  
+`oauth_signature_method` (required) - Signature algorithm (currently only support "HMAC-SHA1")  
+`oauth_timestamp` (required) - Integer representing the time the request is sent. The timestamp should be expressed in number of seconds after January 1, 1970 00:00:00 GMT.  
+
+**Results Example**  
+Results vary depending on method being called. If you pass an invalid access token, you'll receive a `401 Unauthorized` response.
+
 
 ## Methods
 
