@@ -2,7 +2,7 @@ The Khan Academy API gives developers access to all types of Khan Academy data. 
 
 ## Getting Started
 
-Just point your browser at [[http://www.khanacademy.org/api/v1/playlists]], and you've already made your first API call. You have instant access to all of our public library data via the methods below, and once authenticated you can access private user data.
+Just point your browser at [[http://www.khanacademy.org/api/v1/playlists]], and you've already made your first API call. Pretty easy. You have instant access to all of our public playlist and exercise data, and once authenticated you can access private user data and history.
 
 ## Methods
 
