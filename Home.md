@@ -431,3 +431,59 @@ Retrieve UserVideo object representing a specific video, identified by `<youtube
     }
 }
 </pre>
+
+<br/><br/><br/>
+
+`/api/v1/users/exercises`  
+
+**Results**  
+Retrieve list of UserExercise objects representing all exercises engaged by a specific user. Includes information about the number of problems attempted, current streak, longest streak, and more. [[Requires authentication]]. The logged-in user can only retrieve information about herself and her students.
+
+**Parameters**  
+`email` (required) - the email address (coach or student id) of user
+
+**Results Example**
+<pre>[
+    {
+        "exercise": "subtraction_1", 
+        "first_done": "Mon Feb 28 00:17:35 2011", 
+        "kind": "UserExercise", 
+        "last_done": "Thu Apr 21 19:25:11 2011", 
+        "last_review": "Thu Apr 21 19:25:10 2011", 
+        "longest_streak": 26, 
+        "proficient_date": "Mon Feb 28 17:35:25 2011", 
+        "seconds_per_fast_problem": 4.0, 
+        "streak": 26, 
+        "summative": false, 
+        "total_done": 26, 
+        "user": "you@gmail.com"
+    }, 
+    ...
+]</pre>
+
+<br/><br/><br/>
+
+`/api/v1/users/exercises/<exercise_name>`  
+
+**Results**  
+Retrieve UserExercise object representing a specific exercise, identified by `<exercise_name>`, engaged by a specific user. Includes information about the number of problems attempted, current streak, longest streak, and more. [[Requires authentication]]. The logged-in user can only retrieve information about herself and her students.
+
+**Parameters**  
+`email` (required) - the email address (coach or student id) of user
+
+**Results Example**
+<pre>{
+    "exercise": "scientific_notation", 
+    "first_done": "Mon Feb 28 00:46:48 2011", 
+    "kind": "UserExercise", 
+    "last_done": "Mon Feb 28 01:14:43 2011", 
+    "last_review": "Mon Jan  1 00:00:00 0001", 
+    "longest_streak": 1, 
+    "proficient_date": "", 
+    "seconds_per_fast_problem": 11.0, 
+    "streak": 1, 
+    "summative": false, 
+    "total_done": 2, 
+    "user": "http://facebookid.khanacademy.org/1305017"
+}
+</pre>
