@@ -39,6 +39,12 @@ Once the request token is received and authorized, your user's browser will be r
 
 For example, your user will be redirected to: `http://www.khanacademy.org/api/auth/default_callback?oauth_token=6acEfEnhsyFdS6Er&oauth_secret=T3cz27eck39Afw3`
 
+_Choosing a provider_  
+[[http://i.imgur.com/n2Gl1.png|frame]]  
+
+_Getting an authorized request token_   
+[[http://i.imgur.com/vqjGL.png|frame]]
+
 ### 2. Getting an access token
 
 Next, you'll need to exchange your request token for an access token. You don't need the user's browser for this step. You just make a request to our access token url with the proper OAuth parameters, and if successful the response will contain your access token.
