@@ -321,7 +321,6 @@ Retrieve user data about the currently logged in user or the user identified by 
     "joined": "Sun Nov  7 22:53:46 2010", 
     "kind": "UserData", 
     "last_activity": "Wed May  4 06:41:10 2011", 
-    "last_login": "Sun Nov  7 22:53:46 2010", 
     "map_coords": "-0.149799096981:0.727492487312:8", 
     "points": 9188, 
     "proficient_exercises": [
