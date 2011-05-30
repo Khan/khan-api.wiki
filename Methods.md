@@ -34,7 +34,7 @@ Retrieve a list of all videos in the playlist identified by `<playlist_title>`
 **Results Example**
 <pre>[
     {
-        "date_added": "Sun Feb 20 16:31:12 2011", 
+        "date_added": "2011-05-04T06:01:47.908332", 
         "description": "Introduction to evolution, variation in a population and natural selection", 
         "duration": 1059, 
         "ka_url": "http://www.khanacademy.org/video/introduction-to-evolution-and-natural-selection", 
@@ -108,7 +108,7 @@ This method honors `ETag` and `If-None-Match` headers. If your client makes use 
                     "url": "http://gdata.youtube.com/feeds/api/playlists/301908982CBFE20D", 
                     "videos": [
                         {
-                            "date_added": "Sun Feb 20 16:30:25 2011", 
+                            "date_added": "2011-05-04T06:01:47.908332", 
                             "description": "More practice carrying with multiple digit numbers", 
                             "duration": 529, 
                             "ka_url": "http://www.khanacademy.org/video/addition-4", 
@@ -155,7 +155,7 @@ This method honors `ETag` and `If-None-Match` headers. If your client makes use 
         "url": "http://gdata.youtube.com/feeds/api/playlists/50D1D09ABE9CE271", 
         "videos": [
             {
-                "date_added": "Sun Feb 20 16:39:02 2011", 
+                "date_added": "2011-05-04T06:01:47.908332", 
                 "description": "U01_L1_T1_we1 Place Value 1", 
                 "duration": 145, 
                 "ka_url": "http://www.khanacademy.org/video/place-value-1", 
@@ -249,7 +249,7 @@ Retrieve a list of all videos associated with exercise identified by `<exercise_
 **Results Example**
 <pre>[
     {
-        "date_added": "Sun Feb 20 16:48:03 2011", 
+        "date_added": "2011-05-04T06:01:47.908332", 
         "description": "An introduction to logarithms", 
         "duration": 587, 
         "ka_url": "http://www.khanacademy.org/video/introduction-to-logarithms", 
@@ -318,9 +318,9 @@ Retrieve user data about the currently logged in user or the user identified by 
     "coaches": [
         "yourcoach@gmail.com"
     ], 
-    "joined": "Sun Nov  7 22:53:46 2010", 
+    "joined": "2011-02-04T06:01:47.908332", 
     "kind": "UserData", 
-    "last_activity": "Wed May  4 06:41:10 2011", 
+    "last_activity": "2011-05-04T06:01:47.908332", 
     "map_coords": "-0.149799096981:0.727492487312:8", 
     "points": 9188, 
     "proficient_exercises": [
@@ -356,12 +356,12 @@ Retrieve list of UserVideo objects representing all videos watched by a specific
         "duration": 172, 
         "kind": "UserVideo", 
         "last_second_watched": 20, 
-        "last_watched": "Mon Feb 28 00:39:32 2011", 
+        "last_watched": "2011-05-04T06:01:47.908332", 
         "points": 44, 
         "seconds_watched": 10, 
         "user": "you@gmail.com",
         "video": {
-            "date_added": "Sun Feb 20 16:39:42 2011", 
+            "date_added": "2011-03-04T06:01:47.908332", 
             "description": "U03_L2_T2_we1 Multiplying Decimals", 
             "duration": 172, 
             "ka_url": "http://www.khanacademy.org/video/multiplying-decimals", 
@@ -396,12 +396,12 @@ Retrieve UserVideo object representing a specific video, identified by `<youtube
     "duration": 478, 
     "kind": "UserVideo", 
     "last_second_watched": 90, 
-    "last_watched": "Thu Dec 23 15:08:14 2010", 
+    "last_watched": "2011-05-04T06:01:47.908332", 
     "points": 16, 
     "seconds_watched": 10, 
     "user": "you@gmail.com", 
     "video": {
-        "date_added": "Sun Feb 20 16:27:08 2011", 
+        "date_added": "2011-05-04T06:01:47.908332", 
         "description": "(Ax+By)(Ax+By)", 
         "duration": 478, 
         "ka_url": "http://www.khanacademy.org/video/level-1-multiplying-expressions", 
@@ -433,7 +433,7 @@ Retrieve list of UserPlaylist objects representing all playlists watched by a sp
 <pre>[
     {
         "kind": "UserPlaylist", 
-        "last_watched": "Wed Apr 27 20:39:47 2011", 
+        "last_watched": "2011-05-04T06:01:47.908332", 
         "playlist": {
             "api_url": "http://www.khanacademy.org/api/playlistvideos?playlist=Algebra", 
             "description": "Topics covered from very basic algebra all the way through algebra II.  This is the best algebra playlist to start at if you've never seen algebra before.  Once you get your feet wet, you may want to try some of the videos in the \"Algebra I Worked Examples\" playlist.", 
@@ -462,7 +462,7 @@ Retrieve UserPlaylist object representing a specific playlist, identified by `<p
 **Results Example**
 <pre>{
     "kind": "UserPlaylist", 
-    "last_watched": "Wed Apr 27 20:39:47 2011", 
+    "last_watched": "2011-05-04T06:01:47.908332", 
     "playlist": {
         "api_url": "http://www.khanacademy.org/api/playlistvideos?playlist=Algebra", 
         "description": "Topics covered from very basic algebra all the way through algebra II.  This is the best algebra playlist to start at if you've never seen algebra before.  Once you get your feet wet, you may want to try some of the videos in the \"Algebra I Worked Examples\" playlist.", 
@@ -498,7 +498,7 @@ Retrieve list of VideoLog entities representing a user's logs of each session of
         ], 
         "points_earned": 29, 
         "seconds_watched": 20, 
-        "time_watched": "2011-05-27T02:41:53.279837", 
+        "time_watched": "2011-05-04T06:01:47.908332", 
         "user": "you@gmail.com", 
         "video_title": "Ketone Naming"
     }, 
@@ -521,12 +521,12 @@ Retrieve list of UserExercise objects representing all exercises engaged by a sp
 <pre>[
     {
         "exercise": "subtraction_1", 
-        "first_done": "Mon Feb 28 00:17:35 2011", 
+        "first_done": "2011-05-01T06:01:47.908332", 
         "kind": "UserExercise", 
-        "last_done": "Thu Apr 21 19:25:11 2011", 
-        "last_review": "Thu Apr 21 19:25:10 2011", 
+        "last_done": "2011-05-04T06:01:47.908332", 
+        "last_review": "2011-05-02T06:01:47.908332", 
         "longest_streak": 26, 
-        "proficient_date": "Mon Feb 28 17:35:25 2011", 
+        "proficient_date": "2011-05-03T06:01:47.908332", 
         "seconds_per_fast_problem": 4.0, 
         "streak": 26, 
         "summative": false, 
@@ -549,12 +549,12 @@ Retrieve UserExercise object representing a specific exercise, identified by `<e
 **Results Example**
 <pre>{
     "exercise": "scientific_notation", 
-    "first_done": "Mon Feb 28 00:46:48 2011", 
+    "first_done": "2011-05-01T06:01:47.908332", 
     "kind": "UserExercise", 
-    "last_done": "Mon Feb 28 01:14:43 2011", 
-    "last_review": "Mon Jan  1 00:00:00 0001", 
+    "last_done": "2011-05-05T06:01:47.908332", 
+    "last_review": "2011-05-04T06:01:47.908332", 
     "longest_streak": 1, 
-    "proficient_date": "", 
+    "proficient_date": "2011-05-03T06:01:47.908332", 
     "seconds_per_fast_problem": 11.0, 
     "streak": 1, 
     "summative": false, 
