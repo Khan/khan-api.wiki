@@ -6,11 +6,11 @@ Just point your browser at [[http://www.khanacademy.org/api/v1/playlists]], and 
 
 ## Methods
 
-Browse our [full list of all API methods](https://github.com/kamens/khan-api/wiki/Methods).
+Browse our [full list of all API methods](https://github.com/kamens/khan-api/wiki/Khan-Academy-API-Methods).
 
 ## Authentication
 
-The Khan Academy API uses an OAuth flow for [authenticating users](https://github.com/kamens/khan-api/wiki/Authentication).
+The Khan Academy API uses an OAuth flow for [authenticating users](https://github.com/kamens/khan-api/wiki/Khan-Academy-API-Authentication).
 
 ## Other
 
