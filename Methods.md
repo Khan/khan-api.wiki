@@ -530,3 +530,61 @@ Retrieve UserPlaylist object representing a specific playlist, identified by `<p
     "user": "you@gmail.com"
 }
 </pre>
+
+<br/>
+
+###/api/v1/user/videos/&lt;youtube_id&gt;/log  
+
+**Results**  
+Retrieve list of VideoLog entities representing a user's logs of each session of watching a particular video, identified by `youtube_id`. Includes information about when the log of watching a video was started, how long the session lasted, how many points were earned, and more. Requires [[authentication]]. The logged-in user can only retrieve information about herself and her students. Returns maximum of 500 logs per request.
+
+**Parameters**  
+`email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.  
+`dt_start` (optional) - the ISO 8601-formatted date/time to start searching for logs (example: `2011-10-18T02:41:53`)  
+`dt_end` (optional) - the ISO 8601-formatted date/time to stop searching for logs (example: `2011-10-18T02:41:53`)
+
+**Results Example**
+<pre>[
+    {
+        "kind": "VideoLog", 
+        "playlist_titles": [
+            "Organic Chemistry"
+        ], 
+        "points_earned": 29, 
+        "seconds_watched": 20, 
+        "time_watched": "2011-05-27T02:41:53.279837", 
+        "user": "you@gmail.com", 
+        "video_title": "Ketone Naming"
+    }, 
+    ...
+]</pre>
+
+<br/>
+
+###/api/v1/user/exercises/&lt;exercise_name&gt;/log  
+
+**Results**  
+Retrieve list of ProblemLog entities representing a user's logs of each problem done for a particular exercise, identified by `exercise_name`. Includes information about when the problem was done, if the answer was correct, if a hint was used, how long the student took to answer the problem, and more. Requires [[authentication]]. The logged-in user can only retrieve information about herself and her students. Returns maximum of 500 logs per request.
+
+**Parameters**  
+`email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.  
+`dt_start` (optional) - the ISO 8601-formatted date/time to start searching for logs (example: `2011-10-18T02:41:53`)  
+`dt_end` (optional) - the ISO 8601-formatted date/time to stop searching for logs (example: `2011-10-18T02:41:53`)
+
+**Results Example**
+<pre>[
+    {
+        "correct": true, 
+        "earned_proficiency": false, 
+        "exercise": "addition_1", 
+        "exercise_non_summative": "", 
+        "hint_used": false, 
+        "kind": "ProblemLog", 
+        "points_earned": 225, 
+        "problem_number": 1, 
+        "time_done": "2011-05-04T06:01:47.908332", 
+        "time_taken": 4, 
+        "user": "you@gmail.com"
+    }, 
+    ...
+]</pre>
