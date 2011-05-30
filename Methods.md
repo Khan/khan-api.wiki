@@ -298,13 +298,13 @@ Retrieve a list of all exercises associated with video identified by `<youtube_i
 
 ## <a name="users">Users and user data</a>
 
-###/api/v1/users  
+###/api/v1/user  
 
 **Results**  
-Retrieve user data about for the user identified by the `email` parameter. Requires [[authentication]]. The logged-in user can only retrieve information about herself and her students.
+Retrieve user data about the currently logged in user or the user identified by the `email` parameter. Requires [[authentication]]. The logged-in user can only retrieve information about herself and her students.
 
 **Parameters**  
-`email` (required) - the email address (coach or student id) of user, or "me" for currently logged in user
+`email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
 
 **Results Example**
 <pre>{
@@ -338,24 +338,13 @@ Retrieve user data about for the user identified by the `email` parameter. Requi
 
 <br/>
 
-###/api/v1/users/me  
-
-**Results**  
-Retrieve user data about the currently logged in user. Requires [[authentication]].
-
-**Results Example**
-<pre>(same as /api/v1/users above)</pre>
-
-
-<br/>
-
-###/api/v1/users/videos  
+###/api/v1/user/videos  
 
 **Results**  
 Retrieve list of UserVideo objects representing all videos watched by a specific user. Includes information about the amount of each video watched, points received, and more. Requires [[authentication]]. The logged-in user can only retrieve information about herself and her students.
 
 **Parameters**  
-`email` (required) - the email address (coach or student id) of user, or "me" for currently logged in user
+`email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
 
 **Results Example**
 <pre>[
@@ -390,13 +379,13 @@ Retrieve list of UserVideo objects representing all videos watched by a specific
 
 <br/>
 
-###/api/v1/users/videos/&lt;youtube_id&gt;  
+###/api/v1/user/videos/&lt;youtube_id&gt;  
 
 **Results**  
 Retrieve UserVideo object representing a specific video, identified by `<youtube_id>`, watched by a specific user. Includes information about the amount of video watched, points received, and more. Requires [[authentication]]. The logged-in user can only retrieve information about herself and her students.
 
 **Parameters**  
-`email` (required) - the email address (coach or student id) of user, or "me" for currently logged in user
+`email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
 
 **Results Example**
 <pre>{
@@ -429,13 +418,13 @@ Retrieve UserVideo object representing a specific video, identified by `<youtube
 
 <br/>
 
-###/api/v1/users/exercises  
+###/api/v1/user/exercises  
 
 **Results**  
 Retrieve list of UserExercise objects representing all exercises engaged by a specific user. Includes information about the number of problems attempted, current streak, longest streak, and more. Requires [[authentication]]. The logged-in user can only retrieve information about herself and her students.
 
 **Parameters**  
-`email` (required) - the email address (coach or student id) of user, or "me" for currently logged in user
+`email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
 
 **Results Example**
 <pre>[
@@ -458,13 +447,13 @@ Retrieve list of UserExercise objects representing all exercises engaged by a sp
 
 <br/>
 
-###/api/v1/users/exercises/&lt;exercise_name&gt;  
+###/api/v1/user/exercises/&lt;exercise_name&gt;  
 
 **Results**  
 Retrieve UserExercise object representing a specific exercise, identified by `<exercise_name>`, engaged by a specific user. Includes information about the number of problems attempted, current streak, longest streak, and more. Requires [[authentication]]. The logged-in user can only retrieve information about herself and her students.
 
 **Parameters**  
-`email` (required) - the email address (coach or student id) of user, or "me" for currently logged in user
+`email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
 
 **Results Example**
 <pre>{
@@ -486,13 +475,13 @@ Retrieve UserExercise object representing a specific exercise, identified by `<e
 
 <br/>
 
-###/api/v1/users/playlists  
+###/api/v1/user/playlists  
 
 **Results**  
 Retrieve list of UserPlaylist objects representing all playlists watched by a specific user. Includes information about the total number of seconds watched in each playlist, the last time each playlist was watched, and more. Requires [[authentication]]. The logged-in user can only retrieve information about herself and her students.
 
 **Parameters**  
-`email` (required) - the email address (coach or student id) of user, or "me" for currently logged in user
+`email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
 
 **Results Example**
 <pre>[
@@ -516,13 +505,13 @@ Retrieve list of UserPlaylist objects representing all playlists watched by a sp
 
 <br/>
 
-###/api/v1/users/playlists/&lt;playlist_title&gt;  
+###/api/v1/user/playlists/&lt;playlist_title&gt;  
 
 **Results**  
 Retrieve UserPlaylist object representing a specific playlist, identified by `<playlist_title>`, watched by a specific user. Includes information about the total number of seconds watched in each playlist, the last time each playlist was watched, and more. Requires [[authentication]]. The logged-in user can only retrieve information about herself and her students.
 
 **Parameters**  
-`email` (required) - the email address (coach or student id) of user, or "me" for currently logged in user
+`email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
 
 **Results Example**
 <pre>{
