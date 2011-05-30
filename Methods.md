@@ -1,6 +1,8 @@
-<a href="#videos">Videos and Playlists</a>  
-<a href="#exercises">Exercises</a>  
-<a href="#users">Users and User Data</a>  
+* <a href="#videos">Videos and Playlists</a>  
+* <a href="#exercises">Exercises</a>  
+* <a href="#users">Users and User Data</a>  
+  * <a href="#user-videos">User Video History</a>  
+  * <a href="#user-exercises">User Exercise History</a>  
 
 ## <a name="videos">Videos and Playlists</a>
 
@@ -338,6 +340,8 @@ Retrieve user data about the currently logged in user or the user identified by 
 
 <br/>
 
+### <a name="user-videos">User Video History</a>
+
 ###/api/v1/user/videos  
 
 **Results**  
@@ -415,63 +419,6 @@ Retrieve UserVideo object representing a specific video, identified by `<youtube
     }
 }
 </pre>
-
-<br/>
-
-###/api/v1/user/exercises  
-
-**Results**  
-Retrieve list of UserExercise objects representing all exercises engaged by a specific user. Includes information about the number of problems attempted, current streak, longest streak, and more. Requires [[authentication]]. The logged-in user can only retrieve information about herself and her students.
-
-**Parameters**  
-`email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
-
-**Results Example**
-<pre>[
-    {
-        "exercise": "subtraction_1", 
-        "first_done": "Mon Feb 28 00:17:35 2011", 
-        "kind": "UserExercise", 
-        "last_done": "Thu Apr 21 19:25:11 2011", 
-        "last_review": "Thu Apr 21 19:25:10 2011", 
-        "longest_streak": 26, 
-        "proficient_date": "Mon Feb 28 17:35:25 2011", 
-        "seconds_per_fast_problem": 4.0, 
-        "streak": 26, 
-        "summative": false, 
-        "total_done": 26, 
-        "user": "you@gmail.com"
-    }, 
-    ...
-]</pre>
-
-<br/>
-
-###/api/v1/user/exercises/&lt;exercise_name&gt;  
-
-**Results**  
-Retrieve UserExercise object representing a specific exercise, identified by `<exercise_name>`, engaged by a specific user. Includes information about the number of problems attempted, current streak, longest streak, and more. Requires [[authentication]]. The logged-in user can only retrieve information about herself and her students.
-
-**Parameters**  
-`email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
-
-**Results Example**
-<pre>{
-    "exercise": "scientific_notation", 
-    "first_done": "Mon Feb 28 00:46:48 2011", 
-    "kind": "UserExercise", 
-    "last_done": "Mon Feb 28 01:14:43 2011", 
-    "last_review": "Mon Jan  1 00:00:00 0001", 
-    "longest_streak": 1, 
-    "proficient_date": "", 
-    "seconds_per_fast_problem": 11.0, 
-    "streak": 1, 
-    "summative": false, 
-    "total_done": 2, 
-    "user": "you@gmail.com"
-}
-</pre>
-
 
 <br/>
 
@@ -558,6 +505,65 @@ Retrieve list of VideoLog entities representing a user's logs of each session of
     }, 
     ...
 ]</pre>
+
+<br/>
+
+### <a name="user-exercises">User Exercise History</a>
+
+###/api/v1/user/exercises  
+
+**Results**  
+Retrieve list of UserExercise objects representing all exercises engaged by a specific user. Includes information about the number of problems attempted, current streak, longest streak, and more. Requires [[authentication]]. The logged-in user can only retrieve information about herself and her students.
+
+**Parameters**  
+`email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
+
+**Results Example**
+<pre>[
+    {
+        "exercise": "subtraction_1", 
+        "first_done": "Mon Feb 28 00:17:35 2011", 
+        "kind": "UserExercise", 
+        "last_done": "Thu Apr 21 19:25:11 2011", 
+        "last_review": "Thu Apr 21 19:25:10 2011", 
+        "longest_streak": 26, 
+        "proficient_date": "Mon Feb 28 17:35:25 2011", 
+        "seconds_per_fast_problem": 4.0, 
+        "streak": 26, 
+        "summative": false, 
+        "total_done": 26, 
+        "user": "you@gmail.com"
+    }, 
+    ...
+]</pre>
+
+<br/>
+
+###/api/v1/user/exercises/&lt;exercise_name&gt;  
+
+**Results**  
+Retrieve UserExercise object representing a specific exercise, identified by `<exercise_name>`, engaged by a specific user. Includes information about the number of problems attempted, current streak, longest streak, and more. Requires [[authentication]]. The logged-in user can only retrieve information about herself and her students.
+
+**Parameters**  
+`email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
+
+**Results Example**
+<pre>{
+    "exercise": "scientific_notation", 
+    "first_done": "Mon Feb 28 00:46:48 2011", 
+    "kind": "UserExercise", 
+    "last_done": "Mon Feb 28 01:14:43 2011", 
+    "last_review": "Mon Jan  1 00:00:00 0001", 
+    "longest_streak": 1, 
+    "proficient_date": "", 
+    "seconds_per_fast_problem": 11.0, 
+    "streak": 1, 
+    "summative": false, 
+    "total_done": 2, 
+    "user": "you@gmail.com"
+}
+</pre>
+
 
 <br/>
 
