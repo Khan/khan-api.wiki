@@ -6,7 +6,7 @@ Just point your browser at [[http://www.khanacademy.org/api/v1/playlists]], and 
 
 ## Methods
 
-Browse our [full list of all API methods](https://github.com/kamens/khan-api/wiki/Khan-Academy-API-Methods).
+Browse our [full list of all API methods](https://github.com/kamens/khan-api/wiki/Khan-Academy-API-Methods) to check out the video, exercise, and user history data available to you.
 
 ## Authentication
 
