@@ -1,4 +1,3 @@
-
 * <a href="#videos">Videos and Playlists</a>  
 * <a href="#exercises">Exercises</a>  
 * <a href="#users">Users and User Data</a>  
@@ -304,7 +303,7 @@ Retrieve a list of all exercises associated with video identified by `<youtube_i
 ###/api/v1/user  
 
 **Results**  
-Retrieve user data about the currently logged in user or the user identified by the `email` parameter. Requires [authentication](https://github.com/kamens/khan-api/wiki/Khan-Academy-API-Authentication). The logged-in user can only retrieve information about herself and her students.
+Retrieve user data about the currently logged in user or the user identified by the `email` parameter. Requires [authentication](https://github.com/Khan/khan-api/wiki/Khan-Academy-API-Authentication). The logged-in user can only retrieve information about herself and her students.
 
 **Parameters**  
 `email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
@@ -345,7 +344,7 @@ Retrieve user data about the currently logged in user or the user identified by 
 ###/api/v1/user/videos  
 
 **Results**  
-Retrieve list of UserVideo objects representing all videos watched by a specific user. Includes information about the amount of each video watched, points received, and more. Requires [authentication](https://github.com/kamens/khan-api/wiki/Khan-Academy-API-Authentication). The logged-in user can only retrieve information about herself and her students.
+Retrieve list of UserVideo objects representing all videos watched by a specific user. Includes information about the amount of each video watched, points received, and more. Requires [authentication](https://github.com/Khan/khan-api/wiki/Khan-Academy-API-Authentication). The logged-in user can only retrieve information about herself and her students.
 
 **Parameters**  
 `email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
@@ -386,7 +385,7 @@ Retrieve list of UserVideo objects representing all videos watched by a specific
 ###/api/v1/user/videos/&lt;youtube_id&gt;  
 
 **Results**  
-Retrieve UserVideo object representing a specific video, identified by `<youtube_id>`, watched by a specific user. Includes information about the amount of video watched, points received, and more. Requires [authentication](https://github.com/kamens/khan-api/wiki/Khan-Academy-API-Authentication). The logged-in user can only retrieve information about herself and her students.
+Retrieve UserVideo object representing a specific video, identified by `<youtube_id>`, watched by a specific user. Includes information about the amount of video watched, points received, and more. Requires [authentication](https://github.com/Khan/khan-api/wiki/Khan-Academy-API-Authentication). The logged-in user can only retrieve information about herself and her students.
 
 **Parameters**  
 `email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
@@ -425,7 +424,7 @@ Retrieve UserVideo object representing a specific video, identified by `<youtube
 ###/api/v1/user/playlists  
 
 **Results**  
-Retrieve list of UserPlaylist objects representing all playlists watched by a specific user. Includes information about the total number of seconds watched in each playlist, the last time each playlist was watched, and more. Requires [authentication](https://github.com/kamens/khan-api/wiki/Khan-Academy-API-Authentication). The logged-in user can only retrieve information about herself and her students.
+Retrieve list of UserPlaylist objects representing all playlists watched by a specific user. Includes information about the total number of seconds watched in each playlist, the last time each playlist was watched, and more. Requires [authentication](https://github.com/Khan/khan-api/wiki/Khan-Academy-API-Authentication). The logged-in user can only retrieve information about herself and her students.
 
 **Parameters**  
 `email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
@@ -455,7 +454,7 @@ Retrieve list of UserPlaylist objects representing all playlists watched by a sp
 ###/api/v1/user/playlists/&lt;playlist_title&gt;  
 
 **Results**  
-Retrieve UserPlaylist object representing a specific playlist, identified by `<playlist_title>`, watched by a specific user. Includes information about the total number of seconds watched in each playlist, the last time each playlist was watched, and more. Requires [authentication](https://github.com/kamens/khan-api/wiki/Khan-Academy-API-Authentication). The logged-in user can only retrieve information about herself and her students.
+Retrieve UserPlaylist object representing a specific playlist, identified by `<playlist_title>`, watched by a specific user. Includes information about the total number of seconds watched in each playlist, the last time each playlist was watched, and more. Requires [authentication](https://github.com/Khan/khan-api/wiki/Khan-Academy-API-Authentication). The logged-in user can only retrieve information about herself and her students.
 
 **Parameters**  
 `email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
@@ -483,7 +482,7 @@ Retrieve UserPlaylist object representing a specific playlist, identified by `<p
 ###/api/v1/user/videos/&lt;youtube_id&gt;/log  
 
 **Results**  
-Retrieve list of VideoLog entities representing a user's logs of each session of watching a particular video, identified by `youtube_id`. Includes information about when the log of watching a video was started, how long the session lasted, how many points were earned, and more. Requires [authentication](https://github.com/kamens/khan-api/wiki/Khan-Academy-API-Authentication). The logged-in user can only retrieve information about herself and her students. Returns maximum of 500 logs per request.
+Retrieve list of VideoLog entities representing a user's logs of each session of watching a particular video, identified by `youtube_id`. Includes information about when the log of watching a video was started, how long the session lasted, how many points were earned, and more. Requires [authentication](https://github.com/Khan/khan-api/wiki/Khan-Academy-API-Authentication). The logged-in user can only retrieve information about herself and her students. Returns maximum of 500 logs per request.
 
 **Parameters**  
 `email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.  
@@ -513,7 +512,7 @@ Retrieve list of VideoLog entities representing a user's logs of each session of
 ###/api/v1/user/exercises  
 
 **Results**  
-Retrieve list of UserExercise objects representing all exercises engaged by a specific user. Includes information about the number of problems attempted, current streak, longest streak, and more. Requires [authentication](https://github.com/kamens/khan-api/wiki/Khan-Academy-API-Authentication). The logged-in user can only retrieve information about herself and her students.
+Retrieve list of UserExercise objects representing all exercises engaged by a specific user. Includes information about the number of problems attempted, current streak, longest streak, and more. Requires [authentication](https://github.com/Khan/khan-api/wiki/Khan-Academy-API-Authentication). The logged-in user can only retrieve information about herself and her students.
 
 **Parameters**  
 `email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
@@ -542,7 +541,7 @@ Retrieve list of UserExercise objects representing all exercises engaged by a sp
 ###/api/v1/user/exercises/&lt;exercise_name&gt;  
 
 **Results**  
-Retrieve UserExercise object representing a specific exercise, identified by `<exercise_name>`, engaged by a specific user. Includes information about the number of problems attempted, current streak, longest streak, and more. Requires [authentication](https://github.com/kamens/khan-api/wiki/Khan-Academy-API-Authentication). The logged-in user can only retrieve information about herself and her students.
+Retrieve UserExercise object representing a specific exercise, identified by `<exercise_name>`, engaged by a specific user. Includes information about the number of problems attempted, current streak, longest streak, and more. Requires [authentication](https://github.com/Khan/khan-api/wiki/Khan-Academy-API-Authentication). The logged-in user can only retrieve information about herself and her students.
 
 **Parameters**  
 `email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
@@ -570,7 +569,7 @@ Retrieve UserExercise object representing a specific exercise, identified by `<e
 ###/api/v1/user/exercises/&lt;exercise_name&gt;/log  
 
 **Results**  
-Retrieve list of ProblemLog entities representing a user's logs of each problem done for a particular exercise, identified by `exercise_name`. Includes information about when the problem was done, if the answer was correct, if a hint was used, how long the student took to answer the problem, and more. Requires [authentication](https://github.com/kamens/khan-api/wiki/Khan-Academy-API-Authentication). The logged-in user can only retrieve information about herself and her students. Returns maximum of 500 logs per request.
+Retrieve list of ProblemLog entities representing a user's logs of each problem done for a particular exercise, identified by `exercise_name`. Includes information about when the problem was done, if the answer was correct, if a hint was used, how long the student took to answer the problem, and more. Requires [authentication](https://github.com/Khan/khan-api/wiki/Khan-Academy-API-Authentication). The logged-in user can only retrieve information about herself and her students. Returns maximum of 500 logs per request.
 
 **Parameters**  
 `email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.  
