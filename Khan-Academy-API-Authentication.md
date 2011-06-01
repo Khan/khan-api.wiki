@@ -2,7 +2,7 @@ The Khan Academy API uses an [OAuth](http://oauth.net/) flow for authentication 
 
 Have no fear! There are tons of [OAuth client libraries](http://oauth.net/code/) out there that will help you set up each request's required OAuth parameters described below without much work.
 
-You'll need to [[get a consumer token and secret]] for your app before you can start authenticating users. Once you have your consumer token and secret...
+You'll need to [get a consumer token and secret](http://www.khanacademy.org/api-apps/register) for your app before you can start authenticating users. Once you have your consumer token and secret...
 
 ### 1. Getting a request token
 
