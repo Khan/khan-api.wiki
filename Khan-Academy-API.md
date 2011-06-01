@@ -12,6 +12,10 @@ Browse our [full list of all API methods](https://github.com/Khan/khan-api/wiki/
 
 The Khan Academy API uses an OAuth flow for [authenticating users](https://github.com/Khan/khan-api/wiki/Khan-Academy-API-Authentication).
 
+## Example
+
+[This repository's source](https://github.com/Khan/khan-api#readme) contains more detailed examples of using the API.
+
 ## Other
 
 ### JSONP
