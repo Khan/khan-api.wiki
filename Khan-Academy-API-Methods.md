@@ -69,6 +69,7 @@ Retrieve a list of all exercises associated with any videos in the playlist iden
         ], 
         "h_position": 21, 
         "kind": "Exercise", 
+        "ka_url": "http://www.khanacademy.org/exercises?exid=chain_rule_1", 
         "live": true, 
         "name": "chain_rule_1", 
         "prerequisites": [
@@ -195,6 +196,7 @@ Retrieve a list of all exercises in the library
         ], 
         "h_position": 21, 
         "kind": "Exercise", 
+        "ka_url": "http://www.khanacademy.org/exercises?exid=chain_rule_1", 
         "live": true, 
         "name": "chain_rule_1", 
         "prerequisites": [
@@ -224,6 +226,7 @@ Retrieve exercise identified by `<exercise_name>`
     ], 
     "h_position": 12, 
     "kind": "Exercise", 
+    "ka_url": "http://www.khanacademy.org/exercises?exid=logarithms_1", 
     "live": true, 
     "name": "logarithms_1", 
     "prerequisites": [
@@ -283,6 +286,7 @@ Retrieve a list of all exercises associated with video identified by `<youtube_i
         ], 
         "h_position": 12, 
         "kind": "Exercise", 
+        "ka_url": "http://www.khanacademy.org/exercises?exid=logarithms_1", 
         "live": true, 
         "name": "logarithms_1", 
         "prerequisites": [
