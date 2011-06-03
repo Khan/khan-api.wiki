@@ -326,7 +326,7 @@ Retrieve user data about the currently logged in user or the user identified by 
     "kind": "UserData", 
     "last_activity": "2011-05-04T06:01:47.908332", 
     "map_coords": "-0.149799096981:0.727492487312:8", 
-    "nickname": "Your Name",
+    "nickname": "Gob Bluth",
     "points": 9188, 
     "proficient_exercises": [
         "addition_1", 
