@@ -568,7 +568,6 @@ Retrieve UserExercise object representing a specific exercise, identified by `<e
 }
 </pre>
 
-
 <br/>
 
 ###/api/v1/user/exercises/&lt;exercise_name&gt;/log  
@@ -598,3 +597,36 @@ Retrieve list of ProblemLog entities representing a user's logs of each problem 
     }, 
     ...
 ]</pre>
+
+<br/>
+
+###/api/v1/badges  
+
+**Results**  
+Retrieve list of all badges. [Authentication](https://github.com/Khan/khan-api/wiki/Khan-Academy-API-Authentication) is optional. If authenticated, badges that have been earned by the logged-in user will contain extra UserBadge information about the context in which the badge was earned. Some badges may have missing descriptions or be completely hidden if a user is not logged in or has not yet earned the badge.
+
+**Results Example**
+<pre>{
+        "badge_category": 1, 
+        "description": "Going Transonic", 
+        "name": "greattimedproblembadge", 
+        "points": 500, 
+        "safe_extended_description": "Quickly & correctly answer 10 exercise problems in a row (time limit depends on exercise difficulty)", 
+        /* This user_badges property will only be available if an authenticated call is made and the user has earned this badge at least once. */
+        "user_badges": [
+            {
+                "badge_name": "greattimedproblembadge", 
+                "date": "2011-05-04T06:02:05.013938", 
+                "kind": "UserBadge", 
+                "points_earned": 500, 
+                "target_context": {
+                    ... /* The target_context will contain either an Exercise or Playlist entity */ ...
+                }, 
+                "target_context_name": "Addition 1", 
+                "user": "you@gmail.com"
+            },
+            ...
+        ]
+    }, 
+    ...
+</pre>
