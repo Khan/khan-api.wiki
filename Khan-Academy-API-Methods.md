@@ -351,6 +351,7 @@ Retrieve list of all badge categories, which are referenced in the results of bo
         "chart_icon_src": "/images/badges/meteorite-small-chart.png", 
         "description": "Meteorite badges are common and easy to earn when just getting started.", 
         "icon_src": "/images/badges/meteorite-small.png", 
+        "large_icon_src": "/images/badges/meteorite.png", 
         "type_label": "Meteorite"
     }, 
     {
@@ -358,6 +359,7 @@ Retrieve list of all badge categories, which are referenced in the results of bo
         "chart_icon_src": "/images/badges/moon-small-chart.png", 
         "description": "Moon badges are uncommon and represent an investment in learning.", 
         "icon_src": "/images/badges/moon-small.png", 
+        "large_icon_src": "/images/badges/moon.png", 
         "type_label": "Moon"
     }, 
     ...
