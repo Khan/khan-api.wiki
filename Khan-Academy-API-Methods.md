@@ -308,7 +308,10 @@ Retrieve a list of all exercises associated with video identified by `<youtube_i
 ###/api/v1/badges  
 
 **Results**  
-Retrieve list of all badges. [Authentication](https://github.com/Khan/khan-api/wiki/Khan-Academy-API-Authentication) is optional. If authenticated, badges that have been earned by the logged-in user will contain extra UserBadge information about the context in which the badge was earned. Some badges may have missing descriptions or be completely hidden if a user is not logged in or has not yet earned the badge.
+Retrieve list of all badges. [Authentication](https://github.com/Khan/khan-api/wiki/Khan-Academy-API-Authentication) is optional. If authenticated, badges that have been earned by the specified user will contain extra UserBadge information about the context in which the badge was earned. Some badges may have missing descriptions or be completely hidden if a user is not logged in or has not yet earned the badge.  The logged-in user can only retrieve information about herself and her students.
+
+**Parameters**  
+`email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.  
 
 **Results Example**
 <pre>{
@@ -317,7 +320,7 @@ Retrieve list of all badges. [Authentication](https://github.com/Khan/khan-api/w
         "name": "greattimedproblembadge", 
         "points": 500, 
         "safe_extended_description": "Quickly & correctly answer 10 exercise problems in a row (time limit depends on exercise difficulty)", 
-        /* This user_badges property will only be available if an authenticated call is made and the user has earned this badge at least once. */
+        /* The following user_badges property will only exist if an authenticated call is made and the user has earned this badge at least once. */
         "user_badges": [
             {
                 "badge_name": "greattimedproblembadge", 
