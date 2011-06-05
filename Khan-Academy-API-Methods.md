@@ -630,3 +630,27 @@ Retrieve list of all badges. [Authentication](https://github.com/Khan/khan-api/w
     }, 
     ...
 </pre>
+
+###/api/v1/badges/categories  
+
+**Results**  
+Retrieve list of all badge categories, which are referenced in the results of both `/api/v1/badges` and `/api/v1/user`.
+
+**Results Example**
+<pre>[
+    {
+        "category": 0, 
+        "chart_icon_src": "/images/badges/meteorite-small-chart.png", 
+        "description": "Meteorite badges are common and easy to earn when just getting started.", 
+        "icon_src": "/images/badges/meteorite-small.png", 
+        "type_label": "Meteorite"
+    }, 
+    {
+        "category": 1, 
+        "chart_icon_src": "/images/badges/moon-small-chart.png", 
+        "description": "Moon badges are uncommon and represent an investment in learning.", 
+        "icon_src": "/images/badges/moon-small.png", 
+        "type_label": "Moon"
+    }, 
+    ...
+]</pre>
