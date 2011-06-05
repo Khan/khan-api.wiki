@@ -6,11 +6,11 @@ Just point your browser at [[http://www.khanacademy.org/api/v1/playlists]], and 
 
 ## Methods
 
-Browse our [full list of all API methods](https://github.com/Khan/khan-api/wiki/Khan-Academy-API-Methods) to check out the video, exercise, and user history data available to you.
+Browse our [full list of all API methods](https://github.com/Khan/khan-api/wiki/Khan-Academy-API-Methods) to check out the video, exercise, and user history data available to you.  
 
 ## Authentication
 
-The Khan Academy API uses an OAuth flow for [authenticating users](https://github.com/Khan/khan-api/wiki/Khan-Academy-API-Authentication).
+The Khan Academy API uses an OAuth flow for [authenticating users](https://github.com/Khan/khan-api/wiki/Khan-Academy-API-Authentication). You don't have to authenticate unless you're trying to access user-specific data, like `/api/v1/user/exercises`.
 
 ## Examples
 
