@@ -426,6 +426,8 @@ Retrieve list of UserVideo objects representing all videos watched by a specific
 
 **Parameters**  
 `email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
+`dt_start` (optional) - the ISO 8601-formatted date/time to start searching for logs (example: `2011-10-18T02:41:53` finds all UserVideo objects that were most recently watched since that date)  
+`dt_end` (optional) - the ISO 8601-formatted date/time to stop searching for logs (example: `2011-10-18T02:41:53` finds all UserVideo objects that were most recently watched before that date)
 
 **Results Example**
 <pre>[
