@@ -425,7 +425,7 @@ Retrieve user data about the currently logged in user or the user identified by 
 Retrieve list of UserVideo objects representing all videos watched by a specific user. Includes information about the amount of each video watched, points received, and more. Requires [authentication](https://github.com/Khan/khan-api/wiki/Khan-Academy-API-Authentication). The logged-in user can only retrieve information about herself and her students.
 
 **Parameters**  
-`email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
+`email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.  
 `dt_start` (optional) - the ISO 8601-formatted date/time to start searching for logs (example: `2011-10-18T02:41:53` finds all UserVideo objects that were most recently watched since that date)  
 `dt_end` (optional) - the ISO 8601-formatted date/time to stop searching for logs (example: `2011-10-18T02:41:53` finds all UserVideo objects that were most recently watched before that date)
 
