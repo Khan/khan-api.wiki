@@ -181,50 +181,6 @@ This method honors `ETag` and `If-None-Match` headers. If your client makes use 
 
 <br/>
 
-###/api/v1/playlists/search  
-
-**Results**  
-Retrieve all playlists and videos matching the specified search query.
-
-**Parameters**  
-`q` (required) - the search query string, which must have a length greater than 3. Examples: `calculus` or `geometry`.
-
-**Results Example**
-<pre>{
-    "playlists": [
-        {
-            "description": "Topics covered in the first two or three semesters of college calculus.  Everything from limits to derivatives to integrals to vector calculus. Should understand the topics in the pre-calculus playlist first (the limit videos are in both playlists)", 
-            "ka_url": "http://www.khanacademy.org/#calculus", 
-            "kind": "Playlist", 
-            "title": "Calculus", 
-            "url": "http://gdata.youtube.com/feeds/api/playlists/19E79A0638C8D449", 
-            "youtube_id": "19E79A0638C8D449"
-        }, 
-    ], 
-    "videos": [
-        {
-            "date_added": "2011-02-20T16:32:19.277569", 
-            "description": "Introduction to the intuition behind limits", 
-            "duration": 457, 
-            "ka_url": "http://www.khanacademy.org/video/introduction-to-limits", 
-            "keywords": "calculus, math, limit, limits, khan, academy", 
-            "kind": "Video", 
-            "playlists": [
-                "Calculus", 
-                "Precalculus"
-            ], 
-            "readable_id": "introduction-to-limits", 
-            "title": "Introduction to Limits", 
-            "url": "http://www.youtube.com/watch?v=W0VWO4asgmk&feature=youtube_gdata_player", 
-            "views": 322279, 
-            "youtube_id": "W0VWO4asgmk"
-        }, 
-        ...
-    ]
-}</pre>
-
-<br/>
-
 ## <a name="exercises">Exercises</a>
 
 ###/api/v1/exercises  
