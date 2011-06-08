@@ -15,7 +15,7 @@ Retrieve a list of all playlists in the library
 **Results Example**
 <pre>[
     {
-        "ka_url": "http://www.khanacademy.org/api/playlistvideos?playlist=Developmental+Math", 
+        "ka_url": "http://www.khanacademy.org/#developmental-math", 
         "description": "Worked developmental math examples from the Monterey Institute.  These start pretty basic and would prepare a student for the Algebra I worked examples", 
         "kind": "Playlist", 
         "title": "Developmental Math", 
@@ -103,7 +103,7 @@ This method honors `ETag` and `If-None-Match` headers. If your client makes use 
             {
                 "name": "Arithmetic", 
                 "playlist": {
-                    "ka_url": "http://www.khanacademy.org/api/playlistvideos?playlist=Arithmetic", 
+                    "ka_url": "http://www.khanacademy.org/#arithmetic", 
                     "description": "The most basic of the math playlists.  Start here if you have very little background in math fundamentals (or just want to make sure you do).  After watching this playlist, you should be ready for the pre-algebra playlist.", 
                     "kind": "Playlist", 
                     "title": "Arithmetic", 
@@ -150,7 +150,7 @@ This method honors `ETag` and `If-None-Match` headers. If your client makes use 
 **Results Example**
 <pre>[
     {
-        "ka_url": "http://www.khanacademy.org/api/playlistvideos?playlist=Developmental+Math", 
+        "ka_url": "http://www.khanacademy.org/#developmental-math", 
         "description": "Worked developmental math examples from the Monterey Institute.  These start pretty basic and would prepare a student for the Algebra I worked examples", 
         "kind": "Playlist", 
         "title": "Developmental Math", 
@@ -178,6 +178,50 @@ This method honors `ETag` and `If-None-Match` headers. If your client makes use 
     },
     ...
 ]</pre>
+
+<br/>
+
+###/api/v1/playlists/search  
+
+**Results**  
+Retrieve all playlists and videos matching the specified search query.
+
+**Parameters**  
+`q` (required) - the search query string, which must have a length greater than 3. Examples: `calculus` or `geometry`.
+
+**Results Example**
+<pre>{
+    "playlists": [
+        {
+            "description": "Topics covered in the first two or three semesters of college calculus.  Everything from limits to derivatives to integrals to vector calculus. Should understand the topics in the pre-calculus playlist first (the limit videos are in both playlists)", 
+            "ka_url": "http://www.khanacademy.org/#calculus", 
+            "kind": "Playlist", 
+            "title": "Calculus", 
+            "url": "http://gdata.youtube.com/feeds/api/playlists/19E79A0638C8D449", 
+            "youtube_id": "19E79A0638C8D449"
+        }, 
+    ], 
+    "videos": [
+        {
+            "date_added": "2011-02-20T16:32:19.277569", 
+            "description": "Introduction to the intuition behind limits", 
+            "duration": 457, 
+            "ka_url": "http://www.khanacademy.org/video/introduction-to-limits", 
+            "keywords": "calculus, math, limit, limits, khan, academy", 
+            "kind": "Video", 
+            "playlists": [
+                "Calculus", 
+                "Precalculus"
+            ], 
+            "readable_id": "introduction-to-limits", 
+            "title": "Introduction to Limits", 
+            "url": "http://www.youtube.com/watch?v=W0VWO4asgmk&feature=youtube_gdata_player", 
+            "views": 322279, 
+            "youtube_id": "W0VWO4asgmk"
+        }, 
+        ...
+    ]
+}</pre>
 
 <br/>
 
@@ -534,7 +578,7 @@ Retrieve list of UserPlaylist objects representing all playlists watched by a sp
         "kind": "UserPlaylist", 
         "last_watched": "2011-05-04T06:01:47.908332", 
         "playlist": {
-            "ka_url": "http://www.khanacademy.org/api/playlistvideos?playlist=Algebra", 
+            "ka_url": "http://www.khanacademy.org/#algebra", 
             "description": "Topics covered from very basic algebra all the way through algebra II.  This is the best algebra playlist to start at if you've never seen algebra before.  Once you get your feet wet, you may want to try some of the videos in the \"Algebra I Worked Examples\" playlist.", 
             "kind": "Playlist", 
             "title": "Algebra", 
@@ -563,7 +607,7 @@ Retrieve UserPlaylist object representing a specific playlist, identified by `<p
     "kind": "UserPlaylist", 
     "last_watched": "2011-05-04T06:01:47.908332", 
     "playlist": {
-        "ka_url": "http://www.khanacademy.org/api/playlistvideos?playlist=Algebra", 
+        "ka_url": "http://www.khanacademy.org/#algebra", 
         "description": "Topics covered from very basic algebra all the way through algebra II.  This is the best algebra playlist to start at if you've never seen algebra before.  Once you get your feet wet, you may want to try some of the videos in the \"Algebra I Worked Examples\" playlist.", 
         "kind": "Playlist", 
         "title": "Algebra", 
@@ -682,6 +726,7 @@ Retrieve list of ProblemLog entities representing a user's logs of each problem 
         "exercise": "addition_1", 
         "exercise_non_summative": "", 
         "hint_used": false, 
+        "ka_url": "http://www.khanacademy.org/exercises?exid=addition_1&read_only=1&problem_number=1"
         "kind": "ProblemLog", 
         "points_earned": 225, 
         "problem_number": 1, 
