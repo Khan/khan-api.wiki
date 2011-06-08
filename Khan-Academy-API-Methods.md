@@ -339,6 +339,8 @@ Retrieve list of all badges. [Authentication](https://github.com/Khan/khan-api/w
     ...
 </pre>
 
+<br/>
+
 ###/api/v1/badges/categories  
 
 **Results**  
@@ -364,6 +366,23 @@ Retrieve list of all badge categories, which are referenced in the results of bo
     }, 
     ...
 ]</pre>
+
+<br/>
+
+###/api/v1/badges/categories/&lt;category&gt;  
+
+**Results**  
+Retrieve specific badge category identified by `<category>`.
+
+**Results Example**
+<pre>{
+    "category": 1, 
+    "chart_icon_src": "/images/badges/moon-small-chart.png", 
+    "description": "Moon badges are uncommon and represent an investment in learning.", 
+    "icon_src": "/images/badges/moon-small.png", 
+    "large_icon_src": "/images/badges/moon.png", 
+    "type_label": "Moon"
+}</pre>
 
 <br/>
 
