@@ -1,4 +1,3 @@
-
 * <a href="#videos">Videos and Playlists</a>  
 * <a href="#exercises">Exercises</a>  
 * <a href="#badges">Badges</a>  
@@ -179,6 +178,32 @@ This method honors `ETag` and `If-None-Match` headers. If your client makes use 
     },
     ...
 ]</pre>
+
+<br/>
+
+###/api/v1/videos/&lt;youtube_id&gt;
+
+**Results**  
+Retrieve the video identified by `<youtube_id>`
+
+**Results Example**
+<pre>{
+    "date_added": "2011-02-20T16:39:02", 
+    "description": "U01_L1_T1_we1 Place Value 1", 
+    "download_url": "", 
+    "duration": 145, 
+    "ka_url": "http://www.khanacademy.org/video/place-value-1", 
+    "keywords": "U01_L1_T1_we1, Place, Value", 
+    "kind": "Video", 
+    "playlists": [
+        "Developmental Math"
+    ], 
+    "readable_id": "place-value-1", 
+    "title": "Place Value 1", 
+    "url": "http://www.youtube.com/watch?v=jxA8MffVmPs&feature=youtube_gdata_player", 
+    "views": 57978, 
+    "youtube_id": "jxA8MffVmPs"
+}</pre>
 
 <br/>
 
