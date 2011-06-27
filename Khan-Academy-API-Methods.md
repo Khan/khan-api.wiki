@@ -1,3 +1,5 @@
+All methods below must be prefixed with a base URL of `http://www.khanacademy.org` (note the required `www.`).
+
 * <a href="#videos">Videos and Playlists</a>  
 * <a href="#exercises">Exercises</a>  
 * <a href="#badges">Badges</a>  
