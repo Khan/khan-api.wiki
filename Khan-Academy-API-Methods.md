@@ -195,7 +195,9 @@ This method honors `ETag` and `If-None-Match` headers. If your client makes use 
 Retrieve the video identified by `<youtube_id>`
 
 **Results Example**
-<pre>{
+
+```
+{
     "date_added": "2011-02-20T16:39:02", 
     "description": "U01_L1_T1_we1 Place Value 1", 
     "download_url": "", 
@@ -211,7 +213,8 @@ Retrieve the video identified by `<youtube_id>`
     "url": "http://www.youtube.com/watch?v=jxA8MffVmPs&feature=youtube_gdata_player", 
     "views": 57978, 
     "youtube_id": "jxA8MffVmPs"
-}</pre>
+}
+```
 
 <br/>
 
