@@ -1,13 +1,17 @@
 All methods below must be prefixed with a base URL of `http://www.khanacademy.org` (note the required `www.`).
 
-* <a href="#videos">Videos and Playlists</a>  
+* [Playlists and Videos](#playlists-and-videos)
+  * [Playlists](#playlists)
+  * [Videos](#videos)
 * <a href="#exercises">Exercises</a>  
 * <a href="#badges">Badges</a>  
 * <a href="#users">Users and User Data</a>  
   * <a href="#user-videos">User Video History</a>  
   * <a href="#user-exercises">User Exercise History</a>  
 
-## <a name="videos">Videos and Playlists</a>
+## <a name="playlists-and-videos">Videos and Playlists</a>
+
+### <a name="playlists">Playlists</a>
 
 ###/api/v1/playlists  
 
@@ -183,6 +187,8 @@ This method honors `ETag` and `If-None-Match` headers. If your client makes use 
 
 <br/>
 
+### <a name="videos">Videos</a>
+
 ###/api/v1/videos/&lt;youtube_id&gt;
 
 **Results**  
@@ -208,6 +214,36 @@ Retrieve the video identified by `<youtube_id>`
 }</pre>
 
 <br/>
+
+
+###/api/v1/videos/&lt;youtube_id&gt;/exercises  
+
+**Results**  
+Retrieve a list of all exercises associated with video identified by `<youtube_id>`
+
+**Results Example**
+<pre>[
+    {
+        "covers": [
+            "multiplication_1"
+        ], 
+        "h_position": 12, 
+        "kind": "Exercise", 
+        "ka_url": "http://www.khanacademy.org/exercises?exid=logarithms_1", 
+        "live": true, 
+        "name": "logarithms_1", 
+        "prerequisites": [
+            "exponents_3"
+        ], 
+        "seconds_per_fast_problem": 8.0, 
+        "short_display_name": "Log. 1", 
+        "summative": false, 
+        "v_position": 3
+    },
+    ...
+]</pre>
+
+<br>
 
 ## <a name="exercises">Exercises</a>
 
@@ -300,34 +336,6 @@ Retrieve a list of all videos associated with exercise identified by `<exercise_
     ...
 ]</pre>
 
-<br/>
-
-###/api/v1/videos/&lt;youtube_id&gt;/exercises  
-
-**Results**  
-Retrieve a list of all exercises associated with video identified by `<youtube_id>`
-
-**Results Example**
-<pre>[
-    {
-        "covers": [
-            "multiplication_1"
-        ], 
-        "h_position": 12, 
-        "kind": "Exercise", 
-        "ka_url": "http://www.khanacademy.org/exercises?exid=logarithms_1", 
-        "live": true, 
-        "name": "logarithms_1", 
-        "prerequisites": [
-            "exponents_3"
-        ], 
-        "seconds_per_fast_problem": 8.0, 
-        "short_display_name": "Log. 1", 
-        "summative": false, 
-        "v_position": 3
-    },
-    ...
-]</pre>
 
 <br/>
 
