@@ -1,4 +1,16 @@
-The Khan Academy API gives developers access to all types of Khan Academy data. It's a RESTful API, and all data is returned via JSON.
+The Khan Academy API gives developers access to nearly all types of Khan Academy data via a RESTful API that outputs easy-to-parse JSON.
+
+## Overview 
+
+At the highest levels, the API will give you information about [Every Playlist](http://www.khanacademy.org/api/v1/playlists). You can use the titles of each playlist to discover the videos within individual playlists (i.e. [Algebra](http://www.khanacademy.org/api/v1/playlists/Algebra/videos), [Banking and Money](http://www.khanacademy.org/api/v1/playlists/Banking%20and%20Money/videos), [Biology](http://www.khanacademy.org/api/v1/playlists/Biology/videos), etc). Or, you can use the playlists to give you info about exercises for each (i.e. [Precalculus](http://www.khanacademy.org/api/v1/playlists/Precalculus/exercises), [Trigonometry](http://www.khanacademy.org/api/v1/playlists/Trigonometry/exercises), [Arithmetic](http://www.khanacademy.org/api/v1/playlists/Arithmetic/videos), etc).
+
+Exercises and Videos are related, so you can ask make a specific api call to find out about a video like [Absolute Value](http://www.khanacademy.org/api/v1/videos/frBJEYvyd-8) or you can ask for that video's [related exercises](http://www.khanacademy.org/api/v1/videos/frBJEYvyd-8/exercises).
+
+Similarly, you can ask about the [Absolute Value Exercise](http://www.khanacademy.org/api/v1/exercises/absolute_value) and in much the same way as in the video example above, find the [exercise's related videos](http://www.khanacademy.org/api/v1/exercises/absolute_value/videos).
+
+You can use these unauthenticated api calls to get information about nearly all of the Khan Academy's library organized in Playlists, or as individual videos or exercises. In addition, you can also retrieve information about the Badges we award via the exercise dashboard.
+
+Authenticated api calls will give you information about the logged in user (either a student or a coach/parent), such as videos seen, exercises completed, playlist progress and so forth. This repository's [README](https://github.com/Khan/khan-api) includes helpful instructions (and a python script) for authenticated api calls. Try it out!
 
 ## Getting Started
 
