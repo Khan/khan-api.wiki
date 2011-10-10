@@ -715,19 +715,34 @@ Retrieve list of ProblemLog entities representing a user's logs of each problem 
 
 **Results Example**
 <pre>[
-    {
+     {
+        "attempts": [
+            "\"7\""
+        ], 
         "correct": true, 
-        "earned_proficiency": false, 
+        "count_attempts": 1, 
+        "count_hints": 0, 
+        "earned_proficiency": "false", 
         "exercise": "addition_1", 
-        "exercise_non_summative": "", 
-        "hint_used": false, 
-        "ka_url": "http://www.khanacademy.org/exercises?exid=addition_1&read_only=1&problem_number=1"
+        "exercise_non_summative": "null", 
+        "hint_after_attempt_list": [], 
+        "hint_time_taken_list": [], 
+        "hint_used": "false", 
+        "ip_address": "98.90.107.999", 
+        "ka_url": "http://www.khanacademy.org/exercises?exid=addition_1&problem_number=24", 
         "kind": "ProblemLog", 
-        "points_earned": 225, 
-        "problem_number": 1, 
-        "time_done": "2011-05-04T06:01:47Z", 
-        "time_taken": 4, 
+        "points_earned": 5, 
+        "problem_number": 24, 
+        "problem_type": "0", 
+        "random_float": 0.66308677373591507, 
+        "seed": "22", 
+        "sha1": "5c80a11e191b98714329c25640301e1b9623f7f6", 
+        "suggested": "false", 
+        "time_done": "2011-10-10T13:34:39", 
+        "time_taken": 3, 
+        "time_taken_attempts": [
+            3
+        ], 
         "user": "you@gmail.com"
-    }, 
-    ...
+    }
 ]</pre>
