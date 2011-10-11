@@ -708,12 +708,12 @@ Retrieve UserExercise object representing a specific exercise, identified by `<e
             "v_position": 5
         }, 
         "exercise_states": {
-            "endangered": "false", 
+            "endangered": false, 
             "proficient": true, 
-            "reviewing": "false", 
-            "struggling": "false", 
-            "suggested": "false", 
-            "summative": "false"
+            "reviewing": false, 
+            "struggling": false, 
+            "suggested": false, 
+            "summative": false
         }, 
         "first_done": "2011-10-11T00:32:55", 
         "kind": "UserExercise", 
@@ -728,7 +728,7 @@ Retrieve UserExercise object representing a specific exercise, identified by `<e
         "seconds_per_fast_problem": 11.0, 
         "streak": 10, 
         "streak_start": 0.012500000000000001, 
-        "summative": "false", 
+        "summative": false, 
         "total_correct": 12, 
         "total_done": 14, 
         "user": "you@gmail.com"
