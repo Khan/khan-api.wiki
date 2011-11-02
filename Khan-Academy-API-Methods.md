@@ -282,7 +282,7 @@ Retrieve a list of all exercises in the library
 
 <br/>
 
-###/api/v1/exercises/&lt;exercise_name&gt;  
+###/api/v1/exercises/&lt;exercise_name&gt;
 
 **Results**  
 Retrieve exercise identified by `<exercise_name>`
@@ -308,6 +308,39 @@ Retrieve exercise identified by `<exercise_name>`
     "summative": false, 
     "v_position": 3
 }</pre>
+
+
+<br/>
+
+###/api/v1/exercises/&lt;exercise_name&gt;/followup_exercises
+
+**Results**  
+Retrieve an array of all the exercises that list `<exercise_name>` as a prerequisite.
+
+**Results Example**
+<pre>[
+    {
+        "covers": [], 
+        "creation_date": "2011-08-29T00:00:00Z", 
+        "display_name": "Subtraction 1", 
+        "h_position": 1, 
+        "ka_url": "http://www.khanacademy.org/exercises?exid=subtraction_1", 
+        "kind": "Exercise", 
+        "live": true, 
+        "name": "subtraction_1", 
+        "num_milestones": 1, 
+        "prerequisites": [
+            "addition_1"
+        ], 
+        "relative_url": "/exercises?exid=subtraction_1", 
+        "required_streak": 10, 
+        "seconds_per_fast_problem": 4.0, 
+        "short_display_name": "Sub. 1", 
+        "summative": false, 
+        "v_position": 5
+    }, 
+    ...
+]</pre>
 
 
 <br/>
