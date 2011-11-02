@@ -770,6 +770,70 @@ Retrieve UserExercise object representing a specific exercise, identified by `<e
 
 <br/>
 
+###/api/v1/user/exercises/&lt;exercise_name&gt;/followup_exercises  
+
+**Results**  
+Retrieve an array of UserExercise objects for all exercises that list `<exercise_name>` as a prerequisite. Includes information about the number of problems attempted, current streak, longest streak, and more. Requires [authentication](https://github.com/Khan/khan-api/wiki/Khan-Academy-API-Authentication). The logged-in user can only retrieve information about herself and her students.
+
+**Parameters**  
+`email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
+
+**Results Example**
+
+    [
+        {
+        "exercise": "scientific_notation", 
+        "exercise_model": {
+            "covers": [], 
+            "creation_date": "2011-08-29T00:00:00", 
+            "display_name": "Scientific notation", 
+            "h_position": 12, 
+            "ka_url": "http://www.khanacademy.org/exercises?exid=scientific_notation", 
+            "kind": "Exercise", 
+            "live": true, 
+            "name": "scientific_notation", 
+            "prerequisites": [
+                "exponents_3", 
+                "exponent_rules"
+            ], 
+            "relative_url": "/exercises?exid=scientific_notation", 
+            "required_streak": 10, 
+            "seconds_per_fast_problem": 11.0, 
+            "short_display_name": "Sci. Notat.", 
+            "summative": "false", 
+            "v_position": 5
+        }, 
+        "exercise_states": {
+            "endangered": false, 
+            "proficient": true, 
+            "reviewing": false, 
+            "struggling": false, 
+            "suggested": false, 
+            "summative": false
+        }, 
+        "first_done": "2011-10-11T00:32:55", 
+        "kind": "UserExercise", 
+        "last_done": "2011-10-11T00:38:08", 
+        "last_review": "2011-10-11T00:05:42", 
+        "longest_streak": 10, 
+        "next_points": 15, 
+        "point_display": "on", 
+        "proficient_date": "2011-10-11T00:38:08", 
+        "progress": 1.0, 
+        "required_streak": 10, 
+        "seconds_per_fast_problem": 11.0, 
+        "streak": 10, 
+        "streak_start": 0.012500000000000001, 
+        "summative": false, 
+        "total_correct": 12, 
+        "total_done": 14, 
+        "user": "you@gmail.com"
+        },
+    ...,
+    ...]
+
+<br/>
+
 ###/api/v1/user/exercises/&lt;exercise_name&gt;/log  
 
 **Results**  
