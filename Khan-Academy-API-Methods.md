@@ -489,7 +489,6 @@ Retrieve user data about the currently logged in user or the user identified by 
     "joined": "2011-02-04T06:01:47Z", 
     "kind": "UserData", 
     "last_activity": "2011-05-04T06:01:47Z", 
-    "map_coords": "-0.149799096981:0.727492487312:8", 
     "nickname": "Gob Bluth",
     "points": 9188, 
     "proficient_exercises": [
@@ -502,7 +501,8 @@ Retrieve user data about the currently logged in user or the user identified by 
         "subtraction_2"
     ], 
     "total_seconds_watched": 105, 
-    "user": "you@gmail.com"
+    "user_id": "you@gmail.com", 
+    "prettified_user_email": "you@gmail.com"    
 }
 </pre>
 
