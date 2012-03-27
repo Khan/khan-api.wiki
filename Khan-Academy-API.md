@@ -28,6 +28,14 @@ The Khan Academy API uses an OAuth flow for [authenticating users](https://githu
 
 This repository's [source](https://github.com/Khan/khan-api#readme) contains more detailed examples of using and authenticating against the API.
 
+## API Explorer
+
+The [API Explorer](http://api-explorer.khanacademy.org/) demonstrates the responses from most major API methods. It lets you choose a method, tweak parameter values, and see the JSON response.
+
+You'll need to connect via OAuth for any methods that require authentication. If you don't want to, all such methods will return **401 Unauthorized**, but other methods will work as intended.
+
+The explorer doesn't support POST methods.
+
 ## Other
 
 ### JSONP
