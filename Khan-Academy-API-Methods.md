@@ -14,11 +14,11 @@ All methods below must be prefixed with a base URL of `http://www.khanacademy.or
 ### <a name="playlists">Playlists</a>
 
 ###/api/v1/playlists  
-
 **Results**  
 Retrieve a list of all playlists in the library
 
 **Results Example**
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/playlists)
 <pre>[
     {
         "ka_url": "http://www.khanacademy.org/#developmental-math", 
@@ -39,6 +39,7 @@ Retrieve a list of all playlists in the library
 Retrieve a list of all videos in the playlist identified by `<playlist_title>`
 
 **Results Example**
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/playlists/Calculus/videos)
 <pre>[
     {
         "date_added": "2011-05-04T06:01:47Z", 
@@ -68,6 +69,7 @@ Retrieve a list of all videos in the playlist identified by `<playlist_title>`
 Retrieve a list of all exercises associated with any videos in the playlist identified by `<playlist_title>`
 
 **Results Example**
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/playlists/Calculus/exercises)
 <pre>[
     {
         "covers": [
@@ -102,46 +104,47 @@ Retrieve hierarchical organization of all playlists in the library, along with a
 This method honors `ETag` and `If-None-Match` headers. If your client makes use of these headers, you don't have to worry about repeatedly downloading the entire library unless library content has changed since your last download.
 
 **Results Example**
-<pre>[
-    {
-        "name": "Math"
-        "items": [
-            {
-                "name": "Arithmetic", 
-                "playlist": {
-                    "ka_url": "http://www.khanacademy.org/#arithmetic", 
-                    "description": "The most basic of the math playlists.  Start here if you have very little background in math fundamentals (or just want to make sure you do).  After watching this playlist, you should be ready for the pre-algebra playlist.", 
-                    "kind": "Playlist", 
-                    "title": "Arithmetic", 
-                    "url": "http://gdata.youtube.com/feeds/api/playlists/301908982CBFE20D", 
-                    "videos": [
-                        {
-                            "date_added": "2011-05-04T06:01:47Z", 
-                            "description": "More practice carrying with multiple digit numbers", 
-                            "duration": 529, 
-                            "ka_url": "http://www.khanacademy.org/video/addition-4", 
-                            "keywords": "addition, carrying", 
-                            "kind": "Video", 
-                            "playlists": [
-                                "Arithmetic"
-                            ], 
-                            "position": 5, 
-                            "readable_id": "addition-4", 
-                            "title": "Addition 4", 
-                            "url": "http://www.youtube.com/watch?v=fOXo4p4WDKM&feature=youtube_gdata_player", 
-                            "views": 43644, 
-                            "youtube_id": "fOXo4p4WDKM"
-                        }, 
-                        ...
-                    ]
-                }
-            },
-            ...
-        ]
-    },
-    ...
-]</pre>
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/playlists/library)
 
+    [
+        {
+            "name": "Math"
+            "items": [
+                {
+                    "name": "Arithmetic", 
+                    "playlist": {
+                        "ka_url": "http://www.khanacademy.org/#arithmetic", 
+                        "description": "The most basic of the math playlists.  Start here if you have very little background in math fundamentals (or just want to make sure you do).  After watching this playlist, you should be ready for the pre-algebra playlist.", 
+                        "kind": "Playlist", 
+                        "title": "Arithmetic", 
+                        "url": "http://gdata.youtube.com/feeds/api/playlists/301908982CBFE20D", 
+                        "videos": [
+                            {
+                                "date_added": "2011-05-04T06:01:47Z", 
+                                "description": "More practice carrying with multiple digit numbers", 
+                                "duration": 529, 
+                                "ka_url": "http://www.khanacademy.org/video/addition-4", 
+                                "keywords": "addition, carrying", 
+                                "kind": "Video", 
+                                "playlists": [
+                                    "Arithmetic"
+                                ], 
+                                "position": 5, 
+                                "readable_id": "addition-4", 
+                                "title": "Addition 4", 
+                                "url": "http://www.youtube.com/watch?v=fOXo4p4WDKM&feature=youtube_gdata_player", 
+                                "views": 43644, 
+                                "youtube_id": "fOXo4p4WDKM"
+                            }, 
+                            ...
+                        ]
+                    }
+                },
+                ...
+            ]
+        },
+        ...
+    ]
 
 <br/>
 
@@ -154,36 +157,38 @@ Retrieve flat list of all playlists in the library, along with all videos. This 
 This method honors `ETag` and `If-None-Match` headers. If your client makes use of these headers, you don't have to worry about repeatedly downloading the entire library unless library content has changed since your last download.
 
 **Results Example**
-<pre>[
-    {
-        "ka_url": "http://www.khanacademy.org/#developmental-math", 
-        "description": "Worked developmental math examples from the Monterey Institute.  These start pretty basic and would prepare a student for the Algebra I worked examples", 
-        "kind": "Playlist", 
-        "title": "Developmental Math", 
-        "url": "http://gdata.youtube.com/feeds/api/playlists/50D1D09ABE9CE271", 
-        "videos": [
-            {
-                "date_added": "2011-05-04T06:01:47Z", 
-                "description": "U01_L1_T1_we1 Place Value 1", 
-                "duration": 145, 
-                "ka_url": "http://www.khanacademy.org/video/place-value-1", 
-                "keywords": "U01_L1_T1_we1, Place, Value", 
-                "kind": "Video", 
-                "playlists": [
-                    "Developmental Math"
-                ], 
-                "position": 1, 
-                "readable_id": "place-value-1", 
-                "title": "Place Value 1", 
-                "url": "http://www.youtube.com/watch?v=jxA8MffVmPs&feature=youtube_gdata_player", 
-                "views": 48912, 
-                "youtube_id": "jxA8MffVmPs"
-            },
-            ...
-        ]
-    },
-    ...
-]</pre>
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/playlists/library/list)
+
+    [
+        {
+            "ka_url": "http://www.khanacademy.org/#developmental-math", 
+            "description": "Worked developmental math examples from the Monterey Institute.  These start pretty basic and would prepare a student for the Algebra I worked examples", 
+            "kind": "Playlist", 
+            "title": "Developmental Math", 
+            "url": "http://gdata.youtube.com/feeds/api/playlists/50D1D09ABE9CE271", 
+            "videos": [
+                {
+                    "date_added": "2011-05-04T06:01:47Z", 
+                    "description": "U01_L1_T1_we1 Place Value 1", 
+                    "duration": 145, 
+                    "ka_url": "http://www.khanacademy.org/video/place-value-1", 
+                    "keywords": "U01_L1_T1_we1, Place, Value", 
+                    "kind": "Video", 
+                    "playlists": [
+                        "Developmental Math"
+                    ], 
+                    "position": 1, 
+                    "readable_id": "place-value-1", 
+                    "title": "Place Value 1", 
+                    "url": "http://www.youtube.com/watch?v=jxA8MffVmPs&feature=youtube_gdata_player", 
+                    "views": 48912, 
+                    "youtube_id": "jxA8MffVmPs"
+                },
+                ...
+            ]
+        },
+        ...
+    ]
 
 <br/>
 
@@ -195,6 +200,7 @@ This method honors `ETag` and `If-None-Match` headers. If your client makes use 
 Retrieve the video identified by `<youtube_id>`
 
 **Results Example**
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/videos/jxA8MffVmPs)
 
 ```
 {
@@ -225,6 +231,7 @@ Retrieve the video identified by `<youtube_id>`
 Retrieve a list of all exercises associated with video identified by `<youtube_id>`
 
 **Results Example**
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/videos/jxA8MffVmPs/exercises)
 <pre>[
     {
         "covers": [
@@ -256,6 +263,7 @@ Retrieve a list of all exercises associated with video identified by `<youtube_i
 Retrieve a list of all exercises in the library
 
 **Results Example**
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/exercises)
 <pre>[
     {
         "covers": [
@@ -288,6 +296,7 @@ Retrieve a list of all exercises in the library
 Retrieve exercise identified by `<exercise_name>`
 
 **Results Example**
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/exercises/logarithms_1)
 <pre>{
     "covers": [
         "multiplication_1"
@@ -318,6 +327,7 @@ Retrieve exercise identified by `<exercise_name>`
 Retrieve an array of all the exercises that list `<exercise_name>` as a prerequisite.
 
 **Results Example**
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/exercises/subtraction_1/followup_exercises)
 <pre>[
     {
         "covers": [], 
@@ -351,6 +361,7 @@ Retrieve an array of all the exercises that list `<exercise_name>` as a prerequi
 Retrieve a list of all videos associated with exercise identified by `<exercise_name>`
 
 **Results Example**
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/exercises/logarithms_1/videos)
 <pre>[
     {
         "date_added": "2011-05-04T06:01:47Z", 
@@ -386,6 +397,7 @@ Retrieve list of all badges. [Authentication](https://github.com/Khan/khan-api/w
 `email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.  
 
 **Results Example**
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/badges)
 <pre>{
         "badge_category": 1, 
         "description": "Going Transonic", 
@@ -419,6 +431,7 @@ Retrieve list of all badges. [Authentication](https://github.com/Khan/khan-api/w
 Retrieve list of all badge categories, which are referenced in the results of both `/api/v1/badges` and `/api/v1/user`.
 
 **Results Example**
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/badges/categories)
 <pre>[
     {
         "category": 0, 
@@ -447,6 +460,7 @@ Retrieve list of all badge categories, which are referenced in the results of bo
 Retrieve specific badge category identified by `<category>`.
 
 **Results Example**
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/badges/categories/1)
 <pre>{
     "category": 1, 
     "chart_icon_src": "/images/badges/moon-small-chart.png", 
@@ -469,6 +483,7 @@ Retrieve user data about the currently logged in user or the user identified by 
 `email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
 
 **Results Example**
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/user)
 <pre>{
     "all_proficient_exercises": [
         "addition_1", 
@@ -521,6 +536,7 @@ Retrieve list of UserVideo objects representing all videos watched by a specific
 `dt_end` (optional) - the date/time (all dates are in UTC, `YYYY-mm-ddTHH:MM:SS` format) to stop searching for logs (example: `2011-10-18T02:41:53` finds all UserVideo objects that were most recently watched before that date)
 
 **Results Example**
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/user/videos)
 <pre>[
    {
         "completed": false, 
@@ -562,6 +578,7 @@ Retrieve UserVideo object representing a specific video, identified by `<youtube
 `email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
 
 **Results Example**
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/user/videos/Sc0e6xrRJYY)
 <pre>{
     "completed": false, 
     "duration": 478, 
@@ -601,6 +618,7 @@ Retrieve list of UserPlaylist objects representing all playlists watched by a sp
 `email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
 
 **Results Example**
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/user/playlists)
 <pre>[
     {
         "kind": "UserPlaylist", 
@@ -631,6 +649,7 @@ Retrieve UserPlaylist object representing a specific playlist, identified by `<p
 `email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
 
 **Results Example**
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/user/playlists/Algebra)
 <pre>{
     "kind": "UserPlaylist", 
     "last_watched": "2011-05-04T06:01:47Z", 
@@ -661,6 +680,7 @@ Retrieve list of VideoLog entities representing a user's logs of each session of
 `dt_end` (optional) - the date/time (all dates are in UTC, `YYYY-mm-ddTHH:MM:SS` format) to stop searching for logs (example: `2011-10-18T02:41:53`)
 
 **Results Example**
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/user/videos/wD15pD5pCt4/log)
 <pre>[
     {
         "kind": "VideoLog", 
@@ -689,6 +709,7 @@ Retrieve list of UserExercise objects representing all exercises engaged by a sp
 `email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
 
 **Results Example**
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/user/exercises)
 <pre>[
     {
         "exercise": "subtraction_1", 
@@ -718,6 +739,7 @@ Retrieve UserExercise object representing a specific exercise, identified by `<e
 `email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
 
 **Results Example**
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/user/exercises/scientific_notation)
 <pre>{
         "exercise": "scientific_notation", 
         "exercise_model": {
@@ -779,7 +801,8 @@ Retrieve an array of UserExercise objects for all exercises that list `<exercise
 `email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
 
 **Results Example**
-
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/user/exercises/:exercise_name/followup_exercises)
+<pre>
     [
         {
         "exercise": "scientific_notation", 
@@ -831,8 +854,9 @@ Retrieve an array of UserExercise objects for all exercises that list `<exercise
         },
     ...,
     ...]
+</pre>
 
-<br/>
+<br />
 
 ###/api/v1/user/exercises/&lt;exercise_name&gt;/log  
 
@@ -845,6 +869,7 @@ Retrieve list of ProblemLog entities representing a user's logs of each problem 
 `dt_end` (optional) - the date/time (all dates are in ISO 8601 Combined UTC format, `YYYY-mm-ddTHH:MM:SSZ` format) to stop searching for logs (example: `2011-10-18T02:41:53Z`)
 
 **Results Example**
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/user/exercises/:exercise_name/log)
 <pre>[
      {
         "attempts": [
