@@ -89,7 +89,8 @@ Retrieve a list of all exercises associated with any videos in the playlist iden
         "v_position": 5
     }, 
     ...
-]</pre>
+]
+</pre>
 
 <br/>
 
@@ -249,7 +250,8 @@ Retrieve a list of all exercises associated with video identified by `<youtube_i
         "v_position": 3
     },
     ...
-]</pre>
+]
+</pre>
 
 <br>
 
@@ -283,7 +285,8 @@ Retrieve a list of all exercises in the library
         "v_position": 5
     }, 
     ...
-]</pre>
+]
+</pre>
 
 
 <br/>
@@ -348,7 +351,8 @@ Retrieve an array of all the exercises that list `<exercise_name>` as a prerequi
         "v_position": 5
     }, 
     ...
-]</pre>
+]
+</pre>
 
 
 <br/>
@@ -379,7 +383,8 @@ Retrieve a list of all videos associated with exercise identified by `<exercise_
         "youtube_id": "mQTWzLpCcW0"
     },
     ...
-]</pre>
+]
+</pre>
 
 
 <br/>
@@ -448,7 +453,8 @@ Retrieve list of all badge categories, which are referenced in the results of bo
         "type_label": "Moon"
     }, 
     ...
-]</pre>
+]
+</pre>
 
 <br/>
 
@@ -563,7 +569,8 @@ Retrieve list of UserVideo objects representing all videos watched by a specific
         }
     },
     ...
-]</pre>
+]
+</pre>
 
 <br/>
 
@@ -634,7 +641,8 @@ Retrieve list of UserPlaylist objects representing all playlists watched by a sp
         "user": "you@gmail.com"
     },
     ...
-]</pre>
+]
+</pre>
 
 <br/>
 
@@ -692,7 +700,8 @@ Retrieve list of VideoLog entities representing a user's logs of each session of
         "video_title": "Ketone Naming"
     }, 
     ...
-]</pre>
+]
+</pre>
 
 <br/>
 
@@ -724,7 +733,8 @@ Retrieve list of UserExercise objects representing all exercises engaged by a sp
         "user": "you@gmail.com"
     }, 
     ...
-]</pre>
+]
+</pre>
 
 <br/>
 
@@ -899,4 +909,5 @@ Retrieve list of ProblemLog entities representing a user's logs of each problem 
         ], 
         "user": "you@gmail.com"
     }
-]</pre>
+]
+</pre>
