@@ -23,10 +23,9 @@ Retrieve a list of all playlists in the library
     {
         "ka_url": "http://www.khanacademy.org/#developmental-math", 
         "description": "Worked developmental math examples from the Monterey Institute.  These start pretty basic and would prepare a student for the Algebra I worked examples", 
-        "kind": "Playlist", 
+        "kind": "Topic", 
         "title": "Developmental Math", 
-        "url": "http://gdata.youtube.com/feeds/api/playlists/50D1D09ABE9CE271", 
-        "youtube_id": "50D1D09ABE9CE271"
+        "url": "http://gdata.youtube.com/feeds/api/playlists/50D1D09ABE9CE271"
     }, 
     ...
 ]</pre>
