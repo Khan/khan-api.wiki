@@ -48,9 +48,6 @@ Retrieve a list of all videos in the playlist identified by `<playlist_title>`
         "ka_url": "http://www.khanacademy.org/video/introduction-to-evolution-and-natural-selection", 
         "keywords": "evolution, natural, selection, variation, biology", 
         "kind": "Video", 
-        "playlists": [
-            "Biology"
-        ], 
         "position": 1, 
         "readable_id": "introduction-to-evolution-and-natural-selection", 
         "title": "Introduction to Evolution and Natural Selection", 
@@ -59,7 +56,8 @@ Retrieve a list of all videos in the playlist identified by `<playlist_title>`
         "youtube_id": "GcjgWov7mTM"
     }, 
     ...
-]</pre>
+]
+</pre>
 
 <br/>
 
