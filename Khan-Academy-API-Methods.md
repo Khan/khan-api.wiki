@@ -317,7 +317,8 @@ Retrieve exercise identified by `<exercise_name>`
     "suggested": true, 
     "summative": false, 
     "v_position": 3
-}</pre>
+}
+</pre>
 
 
 <br/>
@@ -472,7 +473,8 @@ Retrieve specific badge category identified by `<category>`.
     "icon_src": "/images/badges/moon-small.png", 
     "large_icon_src": "/images/badges/moon.png", 
     "type_label": "Moon"
-}</pre>
+}
+</pre>
 
 <br/>
 
