@@ -234,6 +234,8 @@ This method honors `ETag` and `If-None-Match` headers. If your client makes use 
 ### <a name="videos">Videos</a>
 
 ###/api/v1/videos/&lt;readable_id&gt;
+**Deprecated route**  
+/api/v1/videos/&lt;youtube_id&gt;
 
 **Results**  
 Retrieve the video identified by `<readable_id>`
