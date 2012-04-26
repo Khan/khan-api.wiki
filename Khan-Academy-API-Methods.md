@@ -661,7 +661,7 @@ Retrieve UserVideo object representing a specific video, identified by `<youtube
 
 <br/>
 
-###/api/v1/user/playlists  
+###/api/v1/user/playlists  (deprecated)
 
 **Results**  
 Retrieve list of UserPlaylist objects representing all playlists watched by a specific user. Includes information about the total number of seconds watched in each playlist, the last time each playlist was watched, and more. Requires [authentication](https://github.com/Khan/khan-api/wiki/Khan-Academy-API-Authentication). The logged-in user can only retrieve information about herself and her students.
@@ -689,35 +689,6 @@ Retrieve list of UserPlaylist objects representing all playlists watched by a sp
     },
     ...
 ]
-</pre>
-
-<br/>
-
-###/api/v1/user/playlists/&lt;playlist_title&gt;  
-
-**Results**  
-Retrieve UserPlaylist object representing a specific playlist, identified by `<playlist_title>`, watched by a specific user. Includes information about the total number of seconds watched in each playlist, the last time each playlist was watched, and more. Requires [authentication](https://github.com/Khan/khan-api/wiki/Khan-Academy-API-Authentication). The logged-in user can only retrieve information about herself and her students.
-
-**Parameters**  
-`email` (optional) - the email address (coach or student id) of user. If not provided, defaults to currently logged in user.
-
-**Results Example**
-[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/user/playlists/Algebra)
-<pre>{
-    "kind": "UserPlaylist", 
-    "last_watched": "2011-05-04T06:01:47Z", 
-    "playlist": {
-        "ka_url": "http://www.khanacademy.org/#algebra", 
-        "description": "Topics covered from very basic algebra all the way through algebra II.  This is the best algebra playlist to start at if you've never seen algebra before.  Once you get your feet wet, you may want to try some of the videos in the \"Algebra I Worked Examples\" playlist.", 
-        "kind": "Playlist", 
-        "title": "Algebra", 
-        "url": "http://gdata.youtube.com/feeds/api/playlists/7AF1C14AF1B05894", 
-        "youtube_id": "7AF1C14AF1B05894"
-    }, 
-    "seconds_watched": 49, 
-    "title": "Algebra", 
-    "user": "you@gmail.com"
-}
 </pre>
 
 <br/>
