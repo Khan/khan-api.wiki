@@ -1,153 +1,193 @@
-All methods below must be prefixed with a base URL of `http://www.khanacademy.org` (note the required `www.`).
+All methods below must be prefixed with a base URL of `http://www.khanacademy.org` (note the required `www.`)
 
-* [Playlists and Videos](#playlists-and-videos)
-  * [Playlists](#playlists)
-  * [Videos](#videos)
+* <a href="#topics">Topics</a> 
+* <a href="#videos">Videos</a> 
 * <a href="#exercises">Exercises</a>  
 * <a href="#badges">Badges</a>  
 * <a href="#users">Users and User Data</a>  
   * <a href="#user-videos">User Video History</a>  
   * <a href="#user-exercises">User Exercise History</a>  
 
-## <a name="playlists-and-videos">Videos and Playlists</a>
+##<a name="topics">Topics</a>
 
-### <a name="playlists">Playlists</a>
+###/api/v1/topic/&lt;topic_id&gt; 
 
-###/api/v1/playlists  
 **Results**  
-Retrieve a list of all playlists in the library
+Returns the topic data together with an abbreviated list of its children, where the id property references readable_id for videos, the name for exercises, and the id for topics.  "root" is the topic_id of the root of the tree
 
 **Results Example**
-[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/playlists)
-<pre>[
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/topic/addition-subtraction)
+<pre>
+{
+  "children": [
     {
-        "ka_url": "http://www.khanacademy.org/#developmental-math", 
-        "description": "Worked developmental math examples from the Monterey Institute.  These start pretty basic and would prepare a student for the Algebra I worked examples", 
-        "kind": "Topic", 
-        "title": "Developmental Math", 
-        "url": "http://gdata.youtube.com/feeds/api/playlists/50D1D09ABE9CE271"
-    }, 
+      "hide": false,
+      "id": "addition_3",
+      "kind": "Exercise",
+      "title": "Addition 3",
+      "url": "http://www.khanacademy.org/exercise/addition_3"
+    },
     ...
+  ],  
+  "description": "Adding and subtracting positive and negative whole numbers. Starts with 1+1=2 and covers carrying, borrowing, and word problems.",
+  "extended_slug": "math/arithmetic/addition-subtraction",
+  "hide": false,
+  "id": "addition-subtraction",
+  "ka_url": "http://www.khanacademy.org/#addition-subtraction",
+  "kind": "Topic",
+  "relative_url": "/#addition-subtraction",
+  "standalone_title": "Addition and subtraction",
+  "tags": [],
+  "title": "Addition and subtraction",
+  "topic_page_url": "/math/arithmetic/addition-subtraction"
+}
+</pre>
+
+<br/>
+
+###/api/v1/topic/&lt;topic_id&gt;/videos 
+**Deprecated route**  
+/api/v1/playlists/&lt;playlist_title&gt;/videos
+
+**Results**  
+Retrieve a list of all videos in the topic identified by `<topic_id>`
+
+**Results Example**
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/topic/calculus/videos)
+<pre>[
+  {
+    "date_added": "2012-02-16T21:32:49Z",
+    "description": "Why we study differential calculus",
+    "download_urls": {
+      "m3u8": "http://s3.amazonaws.com/KA-youtube-converted/EKvHQc3QEow.m3u8/EKvHQc3QEow.m3u8",
+      "mp4": "http://s3.amazonaws.com/KA-youtube-converted/EKvHQc3QEow.mp4/EKvHQc3QEow.mp4",
+      "png": "http://s3.amazonaws.com/KA-youtube-converted/EKvHQc3QEow.mp4/EKvHQc3QEow.png"
+    },
+    "duration": 547,
+    "ka_url": "http://www.khanacademy.org/video/newton-leibniz-and-usain-bolt",
+    "keywords": "math, calculus, marquee",
+    "kind": "Video",
+    "position": 1,
+    "readable_id": "newton-leibniz-and-usain-bolt",
+    "relative_url": "/video/newton-leibniz-and-usain-bolt",
+    "title": "Newton Leibniz and Usain Bolt",
+    "url": "http://www.youtube.com/watch?v=EKvHQc3QEow&feature=youtube_gdata_player",
+    "views": 75613,
+    "youtube_id": "EKvHQc3QEow"
+  },
+  ...
 ]
 </pre>
 
 <br/>
 
-###/api/v1/playlists/&lt;playlist_title&gt;/videos  
+###/api/v1/topic/&lt;topic_id&gt;/exercises  
+
+**Old deprecated route**  
+/api/v1/playlists/&lt;playlist_title&gt;/exercises
 
 **Results**  
-Retrieve a list of all videos in the playlist identified by `<playlist_title>`
+Retrieve a list of all exercises in the topic identified by `<topic_id>`
 
 **Results Example**
-[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/playlists/Calculus/videos)
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/topic/calculus/exercises)
 <pre>[
-    {
-        "date_added": "2011-05-04T06:01:47Z", 
-        "description": "Introduction to evolution, variation in a population and natural selection", 
-        "duration": 1059, 
-        "ka_url": "http://www.khanacademy.org/video/introduction-to-evolution-and-natural-selection", 
-        "keywords": "evolution, natural, selection, variation, biology", 
-        "kind": "Video", 
-        "position": 1, 
-        "readable_id": "introduction-to-evolution-and-natural-selection", 
-        "title": "Introduction to Evolution and Natural Selection", 
-        "url": "http://www.youtube.com/watch?v=GcjgWov7mTM&feature=youtube_gdata_player", 
-        "views": 200730, 
-        "youtube_id": "GcjgWov7mTM"
-    }, 
-    ...
+  {
+    "covers": [],
+    "creation_date": "2011-08-29T00:00:00Z",
+    "description": null,
+    "display_name": "Chain rule 1",
+    "h_position": 54,
+    "ka_url": "http://www.khanacademy.org/exercise/chain_rule_1",
+    "kind": "Exercise",
+    "live": true,
+    "name": "chain_rule_1",
+    "prerequisites": [
+      "power_rule",
+      "special_derivatives"
+    ],
+    "relative_url": "/exercise/chain_rule_1",
+    "seconds_per_fast_problem": 10,
+    "sha1": "dcf399dc0718b762a820dbace18f8a1c7e2a0b88",
+    "short_display_name": "Chain Ru. 1",
+    "summative": false,
+    "tags": [],
+    "v_position": -23
+  },
+  ...
 ]
 </pre>
 
 <br/>
 
-###/api/v1/playlists/&lt;playlist_title&gt;/exercises  
+###/api/v1/topictree 
+**Old deprecated route**  
+/api/v1/playlists/library/
 
 **Results**  
-Retrieve a list of all exercises associated with any videos in the playlist identified by `<playlist_title>`
-
-**Results Example**
-[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/playlists/Calculus/exercises)
-<pre>[
-    {
-        "covers": [
-            "special_derivatives", 
-            "power_rule"
-        ], 
-        "h_position": 21, 
-        "kind": "Exercise", 
-        "ka_url": "http://www.khanacademy.org/exercises?exid=chain_rule_1", 
-        "live": true, 
-        "name": "chain_rule_1", 
-        "prerequisites": [
-            "special_derivatives", 
-            "shifting_and_reflecting_functions"
-        ], 
-        "seconds_per_fast_problem": 12.0, 
-        "short_display_name": "Chain Ru. 1", 
-        "summative": false, 
-        "v_position": 5
-    }, 
-    ...
-]
-</pre>
-
-<br/>
-
-###/api/v1/playlists/library  
-
-**Results**  
-Retrieve hierarchical organization of all playlists in the library, along with all videos. This represents the entire Khan Academy video library. Playlists are organized into groups and sub-groups such as "Math" and "Developmental Math," respectively. The general organization follows the "jump to playlist" bar of links found on the www.khanacademy.org homepage.
+Retrieve hierarchical organization of all topics in the library, along with their videos and exercises. This represents the entire Khan Academy content. Topics are organized into groups and sub-groups such as "Math" and "Algebra," respectively. The general organization follows the "jump to topic" bar of links found on the www.khanacademy.org homepage.
 
 **Note**  
 This method honors `ETag` and `If-None-Match` headers. If your client makes use of these headers, you don't have to worry about repeatedly downloading the entire library unless library content has changed since your last download.
 
 **Results Example**
-[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/playlists/library)
-
-    [
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/topictree)
+<pre>
+{
+  "children": [
+    {
+      "children": [
         {
-            "name": "Math"
-            "items": [
-                {
-                    "name": "Arithmetic", 
-                    "playlist": {
-                        "ka_url": "http://www.khanacademy.org/#arithmetic", 
-                        "description": "The most basic of the math playlists.  Start here if you have very little background in math fundamentals (or just want to make sure you do).  After watching this playlist, you should be ready for the pre-algebra playlist.", 
-                        "kind": "Playlist", 
-                        "title": "Arithmetic", 
-                        "url": "http://gdata.youtube.com/feeds/api/playlists/301908982CBFE20D", 
-                        "videos": [
-                            {
-                                "date_added": "2011-05-04T06:01:47Z", 
-                                "description": "More practice carrying with multiple digit numbers", 
-                                "duration": 529, 
-                                "ka_url": "http://www.khanacademy.org/video/addition-4", 
-                                "keywords": "addition, carrying", 
-                                "kind": "Video", 
-                                "playlists": [
-                                    "Arithmetic"
-                                ], 
-                                "position": 5, 
-                                "readable_id": "addition-4", 
-                                "title": "Addition 4", 
-                                "url": "http://www.youtube.com/watch?v=fOXo4p4WDKM&feature=youtube_gdata_player", 
-                                "views": 43644, 
-                                "youtube_id": "fOXo4p4WDKM"
-                            }, 
-                            ...
-                        ]
-                    }
-                },
-                ...
-            ]
+          "date_added": "2011-09-06T10:02:46Z",
+          "description": "www.khanacademy.org",
+          "download_urls": {
+            "m3u8": "http://s3.amazonaws.com/KA-youtube-converted/UDA3fF6WsVQ.m3u8/UDA3fF6WsVQ.m3u8",
+            "mp4": "http://s3.amazonaws.com/KA-youtube-converted/UDA3fF6WsVQ.mp4/UDA3fF6WsVQ.mp4",
+            "png": "http://s3.amazonaws.com/KA-youtube-converted/UDA3fF6WsVQ.mp4/UDA3fF6WsVQ.png"
+          },
+          "duration": 473,
+          "extra_properties": null,
+          "ka_url": "http://www.khanacademy.org/video/thank-you-khan-academy",
+          "keywords": "Khan, Academy, iMovie, export",
+          "kind": "Video",
+          "readable_id": "thank-you-khan-academy",
+          "relative_url": "/video/thank-you-khan-academy",
+          "title": "Thank You Khan Academy!",
+          "url": "http://www.youtube.com/watch?v=UDA3fF6WsVQ&feature=youtube_gdata_player",
+          "views": 44517,
+          "youtube_id": "UDA3fF6WsVQ"
         },
         ...
-    ]
-
+      ]
+      "description": "Collection of interviews with and presentations by Salman Khan.  Also a few other mentions of Khan Academy at other talks.",
+      "extended_slug": "talks-and-interviews",
+      "hide": false,
+      "id": "talks-and-interviews",
+      "ka_url": "http://www.khanacademy.org/#talks-and-interviews",
+      "kind": "Topic",
+      "relative_url": "/#talks-and-interviews",
+      "standalone_title": "Khan Academy-Related Talks and Interviews",
+      "tags": [],
+      "title": "Talks and Interviews",
+      "topic_page_url": "/talks-and-interviews"
+    }
+  ],
+  "description": "All concepts fit into the root of all knowledge",
+  "extended_slug": "root",
+  "hide": true,
+  "id": "root",
+  "ka_url": "http://www.khanacademy.org/#root",
+  "kind": "Topic",
+  "relative_url": "/#root",
+  "standalone_title": "The Root of All Knowledge",
+  "tags": [],
+  "title": "The Root of All Knowledge",
+  "topic_page_url": "/root"
+}
+</pre>
 <br/>
 
-###/api/v1/playlists/library/list  
+###/api/v1/playlists/library/list  (deprecated)
 
 **Results**  
 Retrieve flat list of all playlists in the library, along with all videos. This represents the entire Khan Academy video library.
@@ -193,31 +233,34 @@ This method honors `ETag` and `If-None-Match` headers. If your client makes use 
 
 ### <a name="videos">Videos</a>
 
-###/api/v1/videos/&lt;youtube_id&gt;
+###/api/v1/videos/&lt;readable_id&gt;
 
 **Results**  
-Retrieve the video identified by `<youtube_id>`
+Retrieve the video identified by `<readable_id>`
 
 **Results Example**
-[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/videos/jxA8MffVmPs)
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/videos/adding-subtracting-negative-numbers)
 
 ```
 {
-    "date_added": "2011-02-20T16:39:02", 
-    "description": "U01_L1_T1_we1 Place Value 1", 
-    "download_url": "", 
-    "duration": 145, 
-    "ka_url": "http://www.khanacademy.org/video/place-value-1", 
-    "keywords": "U01_L1_T1_we1, Place, Value", 
-    "kind": "Video", 
-    "playlists": [
-        "Developmental Math"
-    ], 
-    "readable_id": "place-value-1", 
-    "title": "Place Value 1", 
-    "url": "http://www.youtube.com/watch?v=jxA8MffVmPs&feature=youtube_gdata_player", 
-    "views": 57978, 
-    "youtube_id": "jxA8MffVmPs"
+  "date_added": "2011-02-20T16:51:16Z",
+  "description": "Adding and subtracting negative numbers",
+  "download_urls": {
+    "m3u8": "http://s3.amazonaws.com/KA-youtube-converted/C38B33ZywWs.m3u8/C38B33ZywWs.m3u8",
+    "mp4": "http://s3.amazonaws.com/KA-youtube-converted/C38B33ZywWs.mp4/C38B33ZywWs.mp4",
+    "png": "http://s3.amazonaws.com/KA-youtube-converted/C38B33ZywWs.mp4/C38B33ZywWs.png"
+  },
+  "duration": 555,
+  "extra_properties": null,
+  "ka_url": "http://www.khanacademy.org/video/adding-subtracting-negative-numbers",
+  "keywords": "Math, negative, numbers, CC_7_NS_1_c",
+  "kind": "Video",
+  "readable_id": "adding-subtracting-negative-numbers",
+  "relative_url": "/video/adding-subtracting-negative-numbers",
+  "title": "Adding/Subtracting negative numbers",
+  "url": "http://www.youtube.com/watch?v=C38B33ZywWs&feature=youtube_gdata_player",
+  "views": 313883,
+  "youtube_id": "C38B33ZywWs"
 }
 ```
 
