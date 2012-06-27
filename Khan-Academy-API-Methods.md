@@ -390,7 +390,6 @@ Retrieve an array of all the exercises that list `<exercise_name>` as a prerequi
             "addition_1"
         ], 
         "relative_url": "/exercises?exid=subtraction_1", 
-        "required_streak": 10, 
         "seconds_per_fast_problem": 4.0, 
         "short_display_name": "Sub. 1", 
         "summative": false, 
@@ -782,7 +781,6 @@ Retrieve UserExercise object representing a specific exercise, identified by `<e
                 "exponent_rules"
             ], 
             "relative_url": "/exercises?exid=scientific_notation", 
-            "required_streak": 10, 
             "seconds_per_fast_problem": 11.0, 
             "short_display_name": "Sci. Notat.", 
             "summative": "false", 
@@ -805,7 +803,6 @@ Retrieve UserExercise object representing a specific exercise, identified by `<e
         "point_display": "on", 
         "proficient_date": "2011-10-11T00:38:08", 
         "progress": 1.0, 
-        "required_streak": 10, 
         "seconds_per_fast_problem": 11.0, 
         "streak": 10, 
         "streak_start": 0.012500000000000001, 
@@ -846,7 +843,6 @@ Retrieve an array of UserExercise objects for all exercises that list `<exercise
                 "exponent_rules"
             ], 
             "relative_url": "/exercises?exid=scientific_notation", 
-            "required_streak": 10, 
             "seconds_per_fast_problem": 11.0, 
             "short_display_name": "Sci. Notat.", 
             "summative": "false", 
@@ -869,7 +865,6 @@ Retrieve an array of UserExercise objects for all exercises that list `<exercise
         "point_display": "on", 
         "proficient_date": "2011-10-11T00:38:08", 
         "progress": 1.0, 
-        "required_streak": 10, 
         "seconds_per_fast_problem": 11.0, 
         "streak": 10, 
         "streak_start": 0.012500000000000001, 
