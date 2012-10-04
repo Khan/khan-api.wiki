@@ -46,6 +46,6 @@ All API methods return [JSONP](http://en.wikipedia.org/wiki/JSONP) if you add a 
 
 The current API version is 1.0. Documentation for [API v0.1](https://sites.google.com/a/khanacademy.org/forge/for-developers/technical/api) is also available. v0.1 is deprecated, and support will be discontinued on October 31, 2011.
 
-### Terms of Service
+### Terms of Service and Brand Usage Policy
 
-And finally, what you've all been waiting for...the [Khan Academy API Terms of Service](http://www.khanacademy.org/about/api-tos)!
+And finally, what you've all been waiting for...the [Khan Academy API Terms of Service](http://www.khanacademy.org/about/api-tos) and [Trademark and Brand Usage Policy](http://khanacademy.desk.com/customer/portal/articles/730026)!
