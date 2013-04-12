@@ -50,31 +50,45 @@ Returns the topic data together with an abbreviated list of its children, where 
 /api/v1/playlists/&lt;playlist_title&gt;/videos
 
 **Results**  
-Retrieve a list of all videos in the topic identified by `<topic_id>`
+Retrieve a list of all videos in the topic identified by `<topic_id>`. Retrieves topics with a single associated set of videos (like understanding fractions) rather than high level topics that have a variety of subtopics (like calculus).
 
 **Results Example**
-[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/topic/calculus/videos)
+[(view in API Explorer)](http://api-explorer.khanacademy.org/#/api/v1/topic/understanding_fractions/videos)
 <pre>[
   {
-    "date_added": "2012-02-16T21:32:49Z",
-    "description": "Why we study differential calculus",
+    "relative_url": "/video/numerator-and-denominator-of-a-fraction",
+    "has_questions": "live",
+    "keywords": "U02_l1_T1_we1, Numerator, and, Denominator, of, Fraction, CC_3_G_2, CC_3_NF_1",
+    "ka_url": "http://www.khanacademy.org/video/numerator-and-denominator-of-a-fraction",
+    "duration": 151,
+    "translated_title": "Numerator and Denominator of a Fraction",
+    "id": "2600697",
+    "title": "Numerator and Denominator of a Fraction",
+    "views": 294306,
+    "progress_key": "v2600697",
+    "edit_slug": "edit/v/2600697",
+    "author_names": [
+      "Sal Khan",
+      "Monterey Institute for Technology and Education"
+    ],
+    "description": "Numerator and Denominator of a Fraction",
+    "extra_properties": null,
+    "node_slug": "v/numerator-and-denominator-of-a-fraction",
+    "backup_timestamp": "2013-04-12T10:35:37Z",
+    "date_added": "2011-02-20T16:39:06Z",
     "download_urls": {
-      "m3u8": "http://s3.amazonaws.com/KA-youtube-converted/EKvHQc3QEow.m3u8/EKvHQc3QEow.m3u8",
-      "mp4": "http://s3.amazonaws.com/KA-youtube-converted/EKvHQc3QEow.mp4/EKvHQc3QEow.mp4",
-      "png": "http://s3.amazonaws.com/KA-youtube-converted/EKvHQc3QEow.mp4/EKvHQc3QEow.png"
+      "mp4": "http://s3.amazonaws.com/KA-youtube-converted/3XOt1fjWKi8.mp4/3XOt1fjWKi8.mp4",
+      "png": "http://s3.amazonaws.com/KA-youtube-converted/3XOt1fjWKi8.mp4/3XOt1fjWKi8.png",
+      "m3u8": "http://s3.amazonaws.com/KA-youtube-converted/3XOt1fjWKi8.m3u8/3XOt1fjWKi8.m3u8"
     },
-    "duration": 547,
-    "ka_url": "http://www.khanacademy.org/video/newton-leibniz-and-usain-bolt",
-    "keywords": "math, calculus, marquee",
     "kind": "Video",
+    "url": "http://www.youtube.com/watch?v=3XOt1fjWKi8&feature=youtube_gdata_player",
+    "sha": "09ada2bcd463e8db50fa9f60beaa7c1cfeaea95c",
+    "translated_description": "Numerator and Denominator of a Fraction",
+    "image_url": "https://img.youtube.com/vi/3XOt1fjWKi8/hqdefault.jpg",
+    "youtube_id": "3XOt1fjWKi8",
     "position": 1,
-    "readable_id": "newton-leibniz-and-usain-bolt",
-    "relative_url": "/video/newton-leibniz-and-usain-bolt",
-    "title": "Newton Leibniz and Usain Bolt",
-    "url": "http://www.youtube.com/watch?v=EKvHQc3QEow&feature=youtube_gdata_player",
-    "views": 75613,
-    "youtube_id": "EKvHQc3QEow"
-  },
+    "readable_id": "numerator-and-denominator-of-a-fraction"
   ...
 ]
 </pre>
