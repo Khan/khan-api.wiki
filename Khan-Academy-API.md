@@ -18,7 +18,7 @@ Just point your browser at [[http://www.khanacademy.org/api/v1/playlists]], and 
 
 ## Methods
 
-We now have a new [API Explorer](http://api-explorer.khanacademy.org/)! It eliminates many shortcomings of the previous version. The documentation contained there should be your main reference point when dealing with Khan Academy API.
+Check out the [API Explorer](http://api-explorer.khanacademy.org/) to see (and experiment with) all of our API calls. The explorer contains the latest documentation for each call.
 
 ## Authentication
 
