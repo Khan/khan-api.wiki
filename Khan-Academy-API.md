@@ -4,7 +4,7 @@ The Khan Academy API gives developers access to nearly all types of Khan Academy
 
 At the highest levels, the API will give you information about [Every Playlist](http://www.khanacademy.org/api/v1/playlists). You can use the titles of each playlist to discover the videos within individual playlists (i.e. [Algebra](http://www.khanacademy.org/api/v1/playlists/Algebra/videos), [Banking and Money](http://www.khanacademy.org/api/v1/playlists/Banking%20and%20Money/videos), [Biology](http://www.khanacademy.org/api/v1/playlists/Biology/videos), etc). Or, you can use the playlists to give you info about exercises for each (i.e. [Precalculus](http://www.khanacademy.org/api/v1/playlists/Precalculus/exercises), [Trigonometry](http://www.khanacademy.org/api/v1/playlists/Trigonometry/exercises), [Arithmetic](http://www.khanacademy.org/api/v1/playlists/Arithmetic/videos), etc).
 
-Exercises and Videos are related, so you can ask make a specific api call to find out about a video like [Absolute Value](http://www.khanacademy.org/api/v1/videos/frBJEYvyd-8) or you can ask for that video's [related exercises](http://www.khanacademy.org/api/v1/videos/frBJEYvyd-8/exercises).
+Exercises and Videos are related, so you can make a specific api call to find out about a video like [Absolute Value](http://www.khanacademy.org/api/v1/videos/frBJEYvyd-8) or you can ask for that video's [related exercises](http://www.khanacademy.org/api/v1/videos/frBJEYvyd-8/exercises).
 
 Similarly, you can ask about the [Absolute Value Exercise](http://www.khanacademy.org/api/v1/exercises/absolute_value) and in much the same way as in the video example above, find the [exercise's related videos](http://www.khanacademy.org/api/v1/exercises/absolute_value/videos).
 
