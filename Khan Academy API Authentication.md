@@ -1,62 +1,6 @@
-## Authentication Levels for the Khan Academy API
-
-Every API request can be made at one of three authentication levels:
-
-* **No authentication.** When no credentials are specified, you can still
-access requests that return public information. Any requests marked
-"Open Access" in the [API Explorer](http://api-explorer.khanacademy.org/) can
-be accessed without a user login and without registering as an API consumer.
-* **Normal authentication.** When authenticating through OAuth, you may make
-requests on behalf of a logged-in user, and your consumer key is used to
-identify you as a third-party developer. All publicly-documented requests are
-available, but you may only request information about the logged-in user.
-Requests for information about other users (such as students of the logged-in
-user) will be rejected, even if the data would normally be accessible through
-the Khan Academy website.
-* **Trusted authentication.** In certain cases, an API request is given the
-  additional ability to access information about the students of the logged-in user:
-  * When the logged-in user is the same as the user who registered the API key.
-    In other words, we allow coaches to use the API directly to access data on their students.
-  * When the third-party developer has "trusted" status (see below for more details).
-
-
-### About Trusted Authentication
-
-Trusted authentication is an additional layer of
-security to protect student data.
-
-When a user logs into Khan Academy through your app, they agree to trust their
-Khan Academy data with your code, so your app is allowed to access to that
-user's information. However, if the logged-in user is a coach and has students,
-those students have NOT agreed to share their information with your code, even
-though the coach is able to view the student information through the Khan
-Academy website. Since only the logged-in user has agreed to share information
-with your app, we disallow any requests for information about other users.
-
-
-
-
-While it makes sense to restrict student data access in normal cases (typical
-third-parties developing and distributing an app for others to use), there are
-some specific cases where it's acceptable and useful to allow access to the
-students of the logged-in user:
-* In some cases, it's useful for an individual coach to directly develop against
-the API to access data about his or her students. In this case, since the
-third-party developer and the coach are the same person, the students have agreed
-to trust both, so it makes sense to allow access. The API isn't providing any new
-data to anyone; it's just putting the coach's existing data into a more convenient
-format.
-* Some third-party developers have legitimate use cases for developing code used
-by multiple coaches. For example, a school district might want to use the API to
-allow many of its teachers to keep track of student progress on Khan Academy. To
-accommodate for these use cases, Khan Academy is able to remove the restriction by
-giving "trusted" status to specific third-party developers who demonstrate a valid
-use case and enter into a legal agreement regarding data usage.
-
-To apply to be a trusted API consumer, you can email api-questions@khanacademy.org.
-We will need to approve your use case and you will need to sign a Data Use Agreement.
-
 ## Authenticating Against the Khan Academy API
+
+As a third-party developer, you have the option to allow a user to log into Khan Academy through an app you develop using the Khan Academy API, giving your app access to the "Login Required" calls described in the [API Explorer](http://api-explorer.khanacademy.org/). Your API consumer key (see the OAuth details below) is included in each call to identify you as a third-party API user.  Your app may request information about the logged-in user,  but your app may not access information about other users beyond the logged-in user. Such requests will be rejected, even if the data would normally be accessible to the logged-in user on the Khan Academy website. The sole exception is if a coach is also a third-party developer who is using his/her own app directly to access data on his/her own students. In other words, when the logged-in user is the same as the user who registered the API key, the user may access their own (and only their own) students' data. See [here](https://github.com/Khan/khan-api/wiki/Khan-Academy-API-Recommended-Practices#school-or-teacher-usage-of-the-api-to-access-data-for-multiple-students) for the recommended practices for teachers and schools accessing information on their students through the API.
 
 The Khan Academy API uses an [OAuth 1.0](http://oauth.net/) flow for authentication and authorization. We support multiple identity providers (Facebook and Google), so the individual flow for each user logging into the Khan Academy through your application may be slightly different. However, we handle all of that behind the scenes for you, and as a developer you only need to worry about implementing the following OAuth flow. 
 
