@@ -4,7 +4,7 @@ As a third-party developer, you have the option to allow a user to log into Khan
 
 The Khan Academy API uses an [OAuth 1.0](http://oauth.net/) flow for authentication and authorization. We support multiple identity providers (Facebook and Google), so the individual flow for each user logging into the Khan Academy through your application may be slightly different. However, we handle all of that behind the scenes for you, and as a developer you only need to worry about implementing the following OAuth flow. 
 
-Have no fear! There are tons of [OAuth client libraries](http://oauth.net/code/) out there that will help you set up each request's required OAuth parameters described below without much work.
+Have no fear! There are tons of [OAuth client libraries](http://oauth.net/code/) out there that will help you set up each request's required OAuth parameters described below without much work. There's also a small [sample Python client](https://github.com/Khan/khan-api/blob/master/examples/test_client/test.py) in this repo that you can run to see what a working authentication flow looks like.
 
 You'll need to [get a consumer token and secret](http://www.khanacademy.org/api-apps/register) for your app before you can start authenticating users. Once you have your consumer token and secret...
 
