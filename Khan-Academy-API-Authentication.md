@@ -118,3 +118,35 @@ Results vary depending on method being called. If you pass an invalid access tok
 ### Invalid and expired tokens
 
 If the user's token expires, API requests will start receiving a 401 error. When this happens, your app should ask the user to authenticate again.
+
+## API/Authentication FAQ
+
+### Do I always need to go through all of these OAuth steps to access the API?
+
+No, you don't need to follow these steps if you are only interested in using the API to access public information that isn't specific to any particular user. For example, you can load [https://www.khanacademy.org/api/v1/badges](https://www.khanacademy.org/api/v1/badges) without any special authentication to get a JSON list of all badges available on Khan Academy.
+
+However, if you want to get user-specific information (even for yourself), you need to follow these steps.
+
+### Why are there two authentication flows (`/api/auth/` vs. `/api/auth2/`) and what are the similarities and differences between the two?
+
+The v2 flow (`/api/auth2/`) was added in March 2015 to simplify the process of connecting to the Khan Academy API. The old v1 flow implemented OAuth 1 in a non-standard way, and in practice this meant that every KA client library needed to figure out how to configure or extend its OAuth 1 library in a way that works with the KA API. This meant that getting started with the API in a new programming language often required a significant amount of work.
+
+In the new v2 flow, the `request_token` and `authorize` endpoints behave in a more standard way, so most OAuth 1 libraries should just work without requiring any special configuration.
+
+Aside from the behavior of the `request_token` and `authorize` endpoints, the two flows are the same:
+
+* Both flows use OAuth 1.
+* Everything after the authentication step is the same, and both flows provide access to the same set of endpoints.
+* Any registered API consumer will work in either flow.
+
+### The endpoints exposed on the [API explorer](http://api-explorer.khanacademy.org/) don't seem to do what I need. Am I able/allowed to access any other endpoints?
+
+Yes! The API explorer documents our public API, which has URLs starting with `/api/v1`, but unfortunately it's not very well-maintained and lacking in a few areas.
+
+If you're feeling adventurous, though, you're welcome to use any internal undocumented API endpoints. For example, if you load a Khan Academy video page and use your browser's developer tools to look at the ajax requests being sent, you'll see that it gets a URL like `/api/internal/videos/aubZU0iWtgI/transcript`, which contains a JSON response with the video subtitles. That "internal" in the name means that we don't provide documentation, and we may remove the endpoint or change the format in the future, but you're welcome to use any internal endpoints if you keep those caveats in mind.
+
+### Is there a place where I can send questions or report problems?
+
+You can file an issue in this GitHub project, or you can email us at api-questions@khanacademy.org .
+
+Unfortunately, we're not always actively developing and maintaining the API, so we're unlikely to add significant features and may be slow at responding to questions, but we try to get to every question and we hope you'll still find the existing API useful.
