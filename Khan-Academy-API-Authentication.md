@@ -72,6 +72,8 @@ To do this, send a POST request to `https://www.khanacademy.org/api/auth2/author
 `identifier` (required) - Your username or an email address associated with your KA account.  
 `password` (required) - Your Khan Academy password.
 
+The POST request must follow all redirects in order to complete the token authorization process.
+
 If you don't have a password yet, you can always set one on your [account settings page](https://www.khanacademy.org/settings/account).
 
 This action is equivalent to clicking the "Accept" button on the approval page, and will redirect to the callback you specified when getting a request token.
