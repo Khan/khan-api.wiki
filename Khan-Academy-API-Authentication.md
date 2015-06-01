@@ -6,7 +6,7 @@ The Khan Academy API uses an [OAuth 1.0](http://oauth.net/) flow for authenticat
 
 ## Authentication Steps
 
-The current and recommended authentication flow is version 2, which is described below. Version 1 is still supported, and you can find documentation for it on the [Khan Academy Authentication Flow v1](https://github.com/Khan/khan-api/wiki/Khan-Academy-Authentication-Flow-v1) page. Note that the "2" only refers to the authentication flow itself; the flow still uses OAuth 1 and is used to access endpoints starting with `/api/v1/`.
+The current and recommended authentication flow is version 2, which is described below. Version 1 is still supported, and you can find documentation for it on the [Khan Academy Authentication Flow v1](https://github.com/Khan/khan-api/wiki/Khan-Academy-Authentication-Flow-v1-(Deprecated)) page. Note that the "2" only refers to the authentication flow itself; the flow still uses OAuth 1 and is used to access endpoints starting with `/api/v1/`.
 
 ### Getting started
 
