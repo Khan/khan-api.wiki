@@ -2,19 +2,17 @@ The Khan Academy API gives developers access to nearly all types of Khan Academy
 
 ## Overview 
 
-At the highest levels, the API will give you information about [Every Playlist](http://www.khanacademy.org/api/v1/playlists). You can use the titles of each playlist to discover the videos within individual playlists (i.e. [Algebra](http://www.khanacademy.org/api/v1/playlists/Algebra/videos), [Banking and Money](http://www.khanacademy.org/api/v1/playlists/Banking%20and%20Money/videos), [Biology](http://www.khanacademy.org/api/v1/playlists/Biology/videos), etc). Or, you can use the playlists to give you info about exercises for each (i.e. [Precalculus](http://www.khanacademy.org/api/v1/playlists/Precalculus/exercises), [Trigonometry](http://www.khanacademy.org/api/v1/playlists/Trigonometry/exercises), [Arithmetic](http://www.khanacademy.org/api/v1/playlists/Arithmetic/videos), etc).
+At the highest levels, the API will give you information about the [Topictree](http://www.khanacademy.org/api/v1/topictree). You can use the names of each topic to discover the videos within individual topics (i.e. [Overview and History of Algebra](http://www.khanacademy.org/api/v1/topic/overview_hist_alg/videos), [Banking and Money](http://www.khanacademy.org/api/v1/topic/banking-and-money), [Circulatory and Pulmonary Systems](http://www.khanacademy.org/api/v1/topic/circulatory-pulmonary/videos), etc). Or, you can use the topic names to give you info about exercises for each (i.e. [Trigonometric Functions](http://www.khanacademy.org/api/v1/topic/cc-geometry-trig/exercises), [SAT Math Level 1](http://www.khanacademy.org/api/v1/topic/sat-math-level-1/videos), [Tests for Convergence and Divergence](http://www.khanacademy.org/api/v1/topic/convergence-divergence-tests/exercises), etc).
 
-Exercises and Videos are related, so you can make a specific api call to find out about a video like [Absolute Value](http://www.khanacademy.org/api/v1/videos/frBJEYvyd-8) or you can ask for that video's [related exercises](http://www.khanacademy.org/api/v1/videos/frBJEYvyd-8/exercises).
+Exercises and videos are related, so you can make a specific api call to find out about an exercise like the [Absolute Value Exercise](http://www.khanacademy.org/api/v1/exercises/absolute_value) and find the [exercise's related videos](http://www.khanacademy.org/api/v1/exercises/absolute_value/videos).
 
-Similarly, you can ask about the [Absolute Value Exercise](http://www.khanacademy.org/api/v1/exercises/absolute_value) and in much the same way as in the video example above, find the [exercise's related videos](http://www.khanacademy.org/api/v1/exercises/absolute_value/videos).
-
-You can use these unauthenticated api calls to get information about nearly all of the Khan Academy's library organized in Playlists, or as individual videos or exercises. In addition, you can also retrieve information about the Badges we award via the exercise dashboard.
+You can use these unauthenticated api calls to get information about nearly all of the Khan Academy's library organized by topic, or as individual videos or exercises. In addition, you can also retrieve information about the Badges we award via the exercise dashboard.
 
 Authenticated api calls will give you information about the logged in user (either a student or a coach/parent), such as videos seen, exercises completed, playlist progress and so forth. This repository's [README](https://github.com/Khan/khan-api) includes helpful instructions (and a python script) for authenticated api calls. Try it out!
 
 ## Getting Started
 
-Just point your browser at [[http://www.khanacademy.org/api/v1/playlists]], and you've already made your first API call. Pretty easy. You have instant access to all of our public playlist and exercise data, and once authenticated you can access private user data and history.
+Just point your browser at [[http://www.khanacademy.org/api/v1/topictree]], and you've already made your first API call. Pretty easy. You have instant access to all of our public playlist and exercise data, and once authenticated you can access private user data and history.
 
 ## Methods
 
