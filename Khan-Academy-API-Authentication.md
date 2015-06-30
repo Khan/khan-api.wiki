@@ -95,7 +95,6 @@ Takes request token and exchanges it for an access token which can be used to ma
 `oauth_signature` (required) - String generated using the referenced signature method.  
 `oauth_signature_method` (required) - Signature algorithm (currently only support "HMAC-SHA1")  
 `oauth_timestamp` (required) - Integer representing the time the request is sent. The timestamp should be expressed in number of seconds after January 1, 1970 00:00:00 GMT.  
-`oauth_callback` (optional, required if oauth_callback was supplied in the request_token step) - URL to redirect to after request token is received and authorized by the user's chosen identity provider. This url must match the callback url provided in the request_token step, if it was provided.  
 `oauth_verifier` (optional, required if oauth_callback was supplied in the request_token step) - Verifier code provided in the response to the request_token step, if an oauth_callback was originally provided.
 
 **Results Example**  
