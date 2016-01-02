@@ -145,9 +145,3 @@ Aside from the behavior of the `request_token` and `authorize` endpoints, the tw
 Yes! The API explorer documents our public API, which has URLs starting with `/api/v1`, but unfortunately it's not very well-maintained and lacking in a few areas.
 
 If you're feeling adventurous, though, you're welcome to use any internal undocumented API endpoints. For example, if you load a Khan Academy video page and use your browser's developer tools to look at the ajax requests being sent, you'll see that it gets a URL like `/api/internal/videos/aubZU0iWtgI/transcript`, which contains a JSON response with the video subtitles. That "internal" in the name means that we don't provide documentation, and we may remove the endpoint or change the format in the future, but you're welcome to use any internal endpoints if you keep those caveats in mind.
-
-### Is there a place where I can send questions or report problems?
-
-You can file an issue in this GitHub project, or you can email us at api-questions@khanacademy.org .
-
-Unfortunately, we're not always actively developing and maintaining the API, so we're unlikely to add significant features and may be slow at responding to questions, but we try to get to every question and we hope you'll still find the existing API useful.
