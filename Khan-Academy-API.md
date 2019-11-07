@@ -1,4 +1,17 @@
-The Khan Academy API gives developers access to nearly all types of Khan Academy data via a RESTful API that outputs easy-to-parse JSON.
+**Removal notice**: On January 6, 2020, we will be removing many of the Khan Academy APIs. The remaining endpoints will be removed on July 1, 2020. See timing for specific endpoints below.
+In the future, if you’re looking for information about the progress of your students or children, check out the reports available from Teacher Dashboard section of our site.
+
+Removal timing:
+
+| **Endpoints**       | **When removed:**     |
+|---------------------|-----------------------|
+| /api/v1/badges/*    | January 6, 2020       |
+| /api/v1/user/*      | January 6, 2020       |
+| /api/v1/playlists/* | January 6, 2020       |
+| /api/v1/topictree   | July 1, 2020          |
+| /api/v1/topic/*     | July 1, 2020          |
+| /api/v1/videos/*    | July 1, 2020          |
+| /api/v1/exercises/* | July 1, 2020          |
 
 ## Overview 
 
