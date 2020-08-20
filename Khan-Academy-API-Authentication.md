@@ -8,20 +8,6 @@ The Khan Academy API uses an [OAuth 1.0](http://oauth.net/) flow for authenticat
 
 The current and recommended authentication flow is version 2, which is described below. Version 1 is still supported, and you can find documentation for it on the [Khan Academy Authentication Flow v1](https://github.com/Khan/khan-api/wiki/Khan-Academy-Authentication-Flow-v1-(Deprecated)) page. Note that the "2" only refers to the authentication flow itself; the flow still uses OAuth 1 and is used to access endpoints starting with `/api/v1/`.
 
-### Getting started
-
-1. **Register for an API key.** Visit the [Register an App](http://www.khanacademy.org/api-apps/register) page while logged into Khan Academy and fill out the form. Note that the name you enter into the form will show up when the user logs into your app. When you submit the form, you'll receive an API consumer key and an API consumer secret, which you'll use below.
-2. **Check if a Khan Academy client library has already been written for your programming language.** This GitHub repo includes some [sample client libraries](https://github.com/Khan/khan-api/tree/master/examples) that you may be able to work off of to get started. If you find one that works for you, you may be able to skip most of the remaining steps.
-3. **If not, find an OAuth library for your programming language.** There are tons of [OAuth client libraries](http://oauth.net/code/) out there that will help walk you through the authentication flow described below.
-
-Try following the documentation in your OAuth library and configuring it to use these three authentication endpoints:
-
-`https://www.khanacademy.org/api/auth2/request_token`  
-`https://www.khanacademy.org/api/auth2/authorize`  
-`https://www.khanacademy.org/api/auth2/access_token`
-
-In many cases, authentication should just work. If you run into any problems, the steps below describe the process in more detail.
-
 ### 1. Get a request token
 
 The first step is to obtain a request token, which will later be used to allow a user to grant your app access to their Khan Academy account.
